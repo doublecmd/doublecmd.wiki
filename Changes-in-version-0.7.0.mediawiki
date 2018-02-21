@@ -1,0 +1,20 @@
+== Backward incompatible changes ==
+* Internal file associations configuration is now stored in <code>extassoc.xml</code>. The old <code>doublecmd.ext</code> is renamed to <code>doublecmd.ext.obsolete</code> on first start and may be deleted.
+
+== New features and changes ==
+* Tree view panel
+* Selective change attributes
+* Search in archives (wcx plugins)
+* Flat view in archives (wcx plugins)
+* Asymmetric directory synchronization
+* Speed up CRC32/SFV hash calculation time
+* Calculate and verify blake2s, blake2sp hash
+* Many operations can be started initially in queue
+* Enhanced file association dialog
+* Default search template
+* Built-in GVFS support (Linux)
+* Copy NTFS permissions (Windows)
+* Copy files between virtual file sources
+* Edit file in virtual file sources (archives, ftp etc)
+* Capability to choose encoding for each ftp connection
+* Favorite Tabs: capability to save/load group of tabs
