@@ -1,0 +1,19 @@
+If you have an existing installation of Double Commander and you want to test a different version then use one of these methods so that the different version doesn't overwrite your existing configuration. If you wish to test latest development builds, see [[Versions#Development_versions|Development versions]].
+
+== Using <code>--config-dir</code> parameter ==
+
+<ol>
+<li>Download and install/unpack the different version to some directory, let's say <code>C:\newdc</code>.</li>
+<li>(optional) Copy your existing configuration to use with the new version, otherwise a default configuration will be created for the new version. For example choose <code>C:\newdc\config</code> as the configuration directory.<br>
+If your existing installation is the portable version then you need to copy configuration files from the installation directory, otherwise from your user directory:<br>
+  <code>%APPDATA%/doublecmd</code> on Windows<br>
+  <code>$HOME/.config/doublecmd</code> on Linux<br>
+Don't copy the directory itself, just the contents, so that there exists a file <code>C:\newdc\config\doublecmd.xml</code>.
+</li>
+<li>Start DC with a command line parameter <code>--config-dir=C:\newdc\config</code>. If you intend to test many versions frequently it is convenient to add this parameter to the shortcut you use to start each version.
+</li>
+</ol>
+
+== Using <code>UseConfigInProgramDir</code> setting ==
+
+There exists also another possibility, using <pre><UseConfigInProgramDir>True</UseConfigInProgramDir></pre> setting in <code>doublecmd.xml</code> file. If the configuration file exists in the same directory as the executable file and this setting is <code>True</code> then the program directory is used to store configuration. Therefore it is possible to set up different versions to store settings in their respective installation directories without the need to use <code>--config-dir</code> parameter. For example the portable version available for download is set up this way. However, the development versions (nightly builds) don't have configuration by default, so you would need to create this file yourself in the directory where you unpacked/installed the nightly build. Or copy your existing configuration to the new installation directory and then edit <code>doublecmd.xml</code> file and change <code>UseConfigInProgramDir</code> value to <code>True</code>.
