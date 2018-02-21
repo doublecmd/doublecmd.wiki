@@ -1,0 +1,92 @@
+If you find a bug in Double Commander report it to the [http://doublecmd.sourceforge.net/mantisbt/set_project.php?project_id=1 bugtracker].
+
+How to write a bug report:
+
+<ol>
+<li>It is always good to check the latest [[Versions#Development_versions|development version]] to see if the bug hasn't already been fixed.</li>
+<li>Make a separate report for each issue. It is much easier for developers to track single items, so don't include several issues into one report.</li>
+<li>Write a fairly distinct title of the report, so that it is easier to recognize when looking through the list. Titles such as
+<ul><li>''Crash in Double Commander''</li>
+<li>''Cannot copy file''</li></ul> are not good. Better to specify:
+<ul><li>''Crash when dragging file from panel to the toolbar''</li>
+<li>''File is not copied when "Queue as first" mode is chosen and I press "Start"''</li></ul>
+</li>
+<li>Include at least the following information:
+<ul><li>Version of Double Commander (SVN revision if you use development version)</li>
+<li>CPU architecture, operating system version</li>
+<li>Widgetset used, where applicable (for example Linux-GTK2 or Linux-QT4) and version of the underlying library (for example libQT-4.7.2)</li></ul>
+All needed information is displayed when Double Commander is run from console, for example:
+<pre>
+Starting Double Commander
+Double Commander 0.4.6 alpha
+Revision: 3427
+Build: 2011/03/18
+Lazarus: 0.9.30.1-29876
+Free Pascal: 2.5.1
+Platform: i386-Win32-win32/win64
+System: Windows XP SP3
+</pre>
+or in the About box. If you include <code>doublecmd.err</code> in the bug report it already includes needed information.
+</li>
+<li>Explain how to reproduce the bug. Without being able to reproduce the bug it is not likely that it will be fixed. This is especially needed on platforms where the development is limited (like x86_64 architecture for example).</li>
+<li>
+If it is possible attach a screenshot of the issue. It is always helpful to also see what is happenning, especially if a developer does not fully understand the explanation or is not proficient in the language of the report.
+</li>
+<li>If you had a crash include the <code>doublecmd.err</code> file as instructed by the popup window that is shown. The stack trace included in the file will usually result in fixing the bug much faster and is essential if the bug cannot be reproduced. A proper report in <code>doublecmd.err</code> should look like this:
+<pre style="font-size:70%;">
+--------------- 04-05-2010, 18:52:31 ---------------
+| DC v0.4.6 alpha Rev. 2780 -- i386-Win32-win32/win64
+| Windows XP SP1
+Unhandled exception: EAccessViolation: Access violation
+  Stack trace:
+  $0060B008  TFILEVIEW__LOADCONFIGURATION,  line 470 of ./newdesign/ufileview.pas
+  $0060D579  TCOLUMNSFILEVIEW__LOADCONFIGURATION,  line 668 of ./newdesign/ucolumnsfileview.pas
+  $006150E1  TCOLUMNSFILEVIEW__CREATE,  line 2584 of ./newdesign/ucolumnsfileview.pas
+  $00448320  TFRMMAIN__CREATEFILEVIEW,  line 2907 of fmain.pas
+  $00448E49  TFRMMAIN__LOADTABSXML,  line 3079 of fmain.pas
+  $0044C744  TFRMMAIN__LOADWINDOWSTATE,  line 3777 of fmain.pas
+  $0043FA09  TFRMMAIN__FORMCREATE,  line 689 of fmain.pas
+  $0042AC43  TCUSTOMFORM__DOCREATE,  line 759 of ./include/customform.inc
+  $0042CA18  TCUSTOMFORM__CREATE,  line 1634 of ./include/customform.inc
+  $0042E759  TFORM__CREATE,  line 2556 of ./include/customform.inc
+  $00434418  TAPPLICATION__CREATEFORM,  line 2050 of ./include/application.inc
+  $0040335E  main,  line 71 of doublecmd.lpr
+</pre>
+
+If you instead get something like this:
+<pre style="font-size:70%;">
+--------------- 04-05-2010, 18:52:31 ---------------
+| DC v0.4.6 alpha Rev. 2780 -- i386-Win32-win32/win64
+| Windows XP SP1
+Unhandled exception: EAccessViolation: Access violation
+  Stack trace:
+  $0060B008  
+  $0060D579  
+  $006150E1  
+  $00448320  
+  $00448E49  
+  $0044C744  
+  $0043FA09  
+  $0042AC43  
+  $0042CA18  
+  $0042E759  
+  $00434418  
+  $0040335E  
+</pre>
+that means debugging information was not available. Such stack trace is generally useless.
+Make sure you have <code>doublecmd.zdli</code> file present in the same directory as <code>doublecmd</code> executable; both files must come from the same build. <code>doublecmd.zdli</code> is currently generated only in nightly builds to save space and yet retain debugging line information (note that it is not compatible with GDB).
+If you build Double Commander yourself you have to include debugging information to generate useful stack traces (compiler options "-g -gl"). For this reason add <code>nightly</code> parameter to the build script, for example
+
+<code>$ ./build.sh nightly</code>
+
+which will generate <code>doublecmd.zdli</code> file containing debug line information.
+
+On MacOSX Dwarf format needs to be used ("-gw -gl"), see FPC issue nr 7 on [[Issues with FPC, Lazarus]] page. This means that you should use <code>./build.sh nightly</code> command for building, where Dwarf is already enabled. However, <code>doublecmd.zdli</code> will not be generated on MacOSX because the extractor utility only supports ELF and WinPE file formats. Therefore you must comment or remove lines in <code>build.sh</code> that strip the binary of debugging info:
+
+<code>  strip --strip-all doublecmd</code>
+
+Resulting binary will be much larger but has necessary debugging information.
+</li>
+<li>Usage of either English or Russian language is allowed when submitting a bug report to the bugtracker.
+</li>
+</ol>
