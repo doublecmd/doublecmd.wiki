@@ -3,10 +3,10 @@
 
 {|class="wikitable" cellspacing=0 cellpadding="20" style="border: 1px solid;"
 | Latest release
-| [[Versions#081-beta|0.8.1]]
+| [[Versions#081-beta|0.8.1 beta]]
 |-
 | style="border-top: 1px solid black;" | Current development version
-| style="border-top: 1px solid black;" | [[Versions#090-alpha|0.9.0]]
+| style="border-top: 1px solid black;" | [[Versions#090-alpha|0.9.0 alpha]]
 |}
 
 
