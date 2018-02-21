@@ -1,0 +1,10 @@
+== New features and changes ==
+* Built-in directory synchronization tool
+* Flat view (shows all files in the current directory and all subdirectories in a single file window)
+* Regular expressions in file search by content
+* Capability to use wdx-plugins in file search
+* Enhanced directory hotlist (subfolders, set path to both panes etc)
+* New supported archive types: XZ, TXZ, ZIPX
+* SevenZip plugin that supports same archive types as 7-Zip application (Windows)
+* Drag&Drop to external applications (Mac OS X 64 bit)
+* RabbitVCS context menu integration
