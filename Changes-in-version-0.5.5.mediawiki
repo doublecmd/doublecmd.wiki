@@ -1,0 +1,38 @@
+== Backward incompatible changes ==
+* Shortcuts configuration file format has changed. The old configuration is converted on first start, the old file is renamed to <code>shortcuts.scf.ini.obsolete</code> and <code>shortcuts.scf</code> is replaced with the new format.
+* Internal editor highlighter configuration is now stored in <code>highlighters.xml</code>. The old <code>editor.col</code> is renamed to <code>editor.col.obsolete</code> on first start and may be deleted, together with also not needed <code>twilight.col</code>.
+* All history is now stored in <code>history.xml</code>. The old <code>*history.txt</code> is renamed to <code>*history.txt.obsolete</code> on first start and may be deleted.
+* Toolbar configuration is now stored in <code>doublecmd.xml</code> file in <code>Toolbars/MainToolbar</code> section. The old configuration that was stored in <code>doublecmd.bar</code> file is converted on first run. Any other <code>.bar</code> files that were referenced either by <code>cm_OpenBar</code> or <code>cm_ShowButtonMenu</code> commands are converted to submenus. The processed files are renamed to <code>.bar.obsolete</code> and may be later deleted.
+
+== New features and changes ==
+* Mac OS X port
+* Possibility to show icons for actions in the main menu
+* Quick search and quick filter were merged and enhanced:
+*#Filter directories / only files / both directories and files
+*#Case sensitive / insensitive option
+*#Allow changing options (filter, match beginning/end, case sensitivity) for individual tabs without affecting the rest, either with mouse or hotkeys
+*#Allow to continue writing text while the starting modifier Alt or Ctrl+Alt is kept pressed
+* Brief view mode (only shows the file names). Can be enabled from main menu "Show->Brief" or by shortcut Ctrl+F1.
+* Thumbnails view mode (shows preview pictures for various file types). Can be enabled from main menu "Show->Thumbnails" or by shortcut Shift+Ctrl+F1.
+* Typing in command line is not restricted to "by letter" anymore. It is also possible to type with Alt or Ctrl+Alt.
+* Hotkeys can be assigned to work only in some controls and with different parameters. They can also be configured for other windows; new commands have been added to Viewer and Copy/Move windows. It is also possible to start commands after a sequence of more than shortcut.
+* More options for sorting: choose how directories are sorted, choose where new files and updated files are placed in a file list.
+* When file operation starts progress window can be minimized to taskbar or hidden. Copy, Move, Delete commands can be set to not display confirmation window too.
+* The number of queues for file operations is not restricted to 1 anymore. Operations can be moved within a queue and from one queue to another on the fly. Copy, Move operations can be instructed to automatically start in a certain queue via hotkeys.
+* Some commands, like cm_Copy, cm_Rename, cm_Delete, are now more configurable by specifying parameters when assigning a hotkey. Different hotkeys can have a different set of parameters, independently of global settings, for more flexible execution.
+* Compare directories has been added that will highlight files not existing in the opposite panel as well as files that are newer than in the opposite panel.
+* For Copy and Move operations on a local filesystem a template can be used to specify in more details which files/directories to copy or move and which to exclude. Template parameters are basically the same as can be specified in Find Files dialog.
+* New command line parameters. Double Commander can be called with one or two directories as command line parameters. This will set these directories in one or both of the file panels. The switches are NOT case sensitive. 
+:'''Syntax:''' 
+  
+ doublecmd.exe [-T] [-P L|R] [path1\subpath1] [path2\subpath2]
+:or: 
+ doublecmd.exe [-T] [-P L|R] [-L path1\subpath1] [-R path2\subpath2] 
+
+:'''Parameters:''' 
+  
+::'''Path\SubPath'''   Loads the first directory passed to Double Commander into the left panel, and the second into the right panel. Directory names containing spaces must be put in double quotes. Always specify the full path name. 
+:: '''-L'''   Set path in left panel
+:: '''-R'''   Set path in right panel
+:: '''-P'''   Sets the active panel at program start: '''-P L''' left, '''-P R''' right
+:: '''-T'''   Opens the passed dir(s) in new tab(s)
