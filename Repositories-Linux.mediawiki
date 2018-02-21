@@ -1,0 +1,22 @@
+== Repositories for Linux ==
+
+You can install the experimental snapshots of Double Commander development version from two repositories:
+* <strike>PPA repository on Launchpad.net</strike>
+* Repository on openSUSE Build Service (OBS)
+
+== PPA repository on Launchpad.net ==
+
+<strike>This [https://launchpad.net/~alexx2000/+archive/doublecmd-svn repository] contains DEB packages for a several versions of Ubuntu Linux:</strike>
+* <strike>Ubuntu 14.04 (Trusty)</strike>
+
+== Repository on openSUSE Build Service (OBS) ==
+
+This [https://build.opensuse.org/project/show?project=home%3AAlexx2000%3Adoublecmd-svn repository] contains packages for a several popular Linux distributions:
+* Debian 7.0
+* Fedora 20
+* Fedora 21
+* openSUSE 13.1
+* openSUSE 13.2
+* Ubuntu 12.04
+* Ubuntu 14.04
+* Ubuntu 14.10
