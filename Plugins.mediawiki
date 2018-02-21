@@ -1,0 +1,137 @@
+== General ==
+
+Double Commander uses [http://www.ghisler.com Total Commander] plugin API,
+so under Microsoft Windows you can use [http://totalcmd.net plugins from Total Commander].
+
+Below you can find some official and third-party plugins written or ported to Linux (FreeBSD, macOS).
+
+== Content plugins ==
+
+
+=== Exif ===
+
+Show camera data like aperture and exposure time from JPG and Canon RAW image files.
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/exif Source]
+[http://totalcmd.net/plugring/exif.html Original]
+
+=== OpenOfficeInfo ===
+
+This plugin allows to display properties of OpenOffice.org documents.
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/ooinfo Source]
+[http://totalcmd.net/plugring/OOInfo.html Original]
+
+=== Office Open XML ===
+
+Content plugin which allows the user to see Microsoft Office 2007 XML documents properties.
+
+Supported general fields are:
+
+* Category, ContentStatus, ContentType, Created, Creator, Description, Identifier, Keywords, Language, LastModifiedBy, LastPrinted, Modified, Revision, Subject, Title, Version;
+
+Supported application specific fields:
+
+* AppVersion, Application, Characters, CharactersWithSpaces, Company, DigitalSig, DigitalSigExt, DocSecurityLevel, HiddenSlides, HyperlinkBase, HyperlinksChanged, Lines, LinksUpToDate, MMClips, Manager, Notes, Pages, Paragraphs, PresentationFormat, ScaleCrop, SharedDoc, Slides, Template, TotalTime, TotalTimeMin, Words, Titles*, Content*;
+
+ *) Titles and Content fields can be used for search only!
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/ooxml Source]
+[http://totalcmd.net/plugring/office2007_wdx.html Original]
+
+=== Similarity ===
+
+Content plugin for showing strings similarity.
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/similarity Source]
+[http://totalcmd.net/plugring/similarity.html Original]
+
+=== Text Line ===
+
+Plugin is intended to show one line of a text file.
+You can select line number and text encoding, you can replace one substring
+by another.
+
+[https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wdx/textline Source]
+
+=== xpi_wdx ===
+
+It is destined to obtaining the information from xpi- and jar-files in which extensions and themes for Gecko-based applications (Firefox, Thunderbird, etc.) are distributed.
+
+[https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wdx/xpi_wdx Source]
+
+=== wdx_fontinfo ===
+
+Font info WDX plugin for Total and Double Commanders.
+
+[https://github.com/danpla/wdx_fontinfo Source]
+
+=== SimpleFileInfo ===
+
+A small wdx-plugin for Double Commander which provides additional information about the file via libmagic and stat.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/simplefileinfo Source]
+
+== File System ==
+
+=== Android ADB ===
+
+The ultimate ADB (Android Debug Bridge) file system plugin for Double Commander and Total Commander with extra features.
+
+[http://www.uniqtec.eu/applications/android-adb.html Download]
+
+=== hdfs_wfx ===
+
+Hadoop HDFS Double Commander / Tux Commander file system plugin.
+
+[https://github.com/calinrc/hdfs_wfx Source]
+
+== Packer Plugins ==
+
+=== DiskDir ===
+
+Creates a list file with all selected files and directories, including subdirs (e.g. as an index for CD-ROMs). It is called like a packer (Files->Pack)!
+
+[https://github.com/doublecmd/plugins/tree/master/wcx/diskdir Source]
+[http://totalcmd.net/plugring/diskdir.html Original]
+
+=== P7Z Usr ===
+
+This is 7-Zip library WCX plugin for DCMD on Linux using P7ZIP.
+
+[https://github.com/ikk00/p7z-usr Source]
+[https://doublecmd.sourceforge.io/forum/viewtopic.php?f=5&t=3339 Forum]
+
+=== ISO ===
+
+ISO plugin for Double Commander (read CD-ROM images).
+
+[https://doublecmd.sourceforge.io/forum/viewtopic.php?f=5&t=3226 Forum]
+[http://totalcmd.net/plugring/iso.html Original]
+
+=== Torrent ===
+
+Treats .torrent files as archives.
+
+[https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wcx/torrent Source]
+
+== Viewer Plugins ==
+
+=== FileInfo ===
+
+Displays various information about file using command line utilities.
+
+[https://github.com/doublecmd/plugins/tree/master/wlx/fileinfo Source]
+[https://doublecmd.sourceforge.io/forum/viewtopic.php?f=8&t=2727 Forum]
+
+=== wlxwebkit ===
+
+The given plug-in allows to look through Web-pages (*.htm, *.html). It is based on webkitgtk2 engine.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/wlxwebkit Source]
+
+=== gtksourceview ===
+
+Displays source code files with syntax highlighting.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/gtksourceview Source]
