@@ -1,0 +1,212 @@
+== Latest versions ==
+
+
+{|class="wikitable" cellspacing=0 cellpadding="20" style="border: 1px solid;"
+| Latest release
+| [[#{{DCVersionLatestRelease}}|{{DCVersionLatestRelease}}]]
+|-
+| style="border-top: 1px solid black;" | Current development version
+| style="border-top: 1px solid black;" | [[#{{DCVersionDevelopment}}|{{DCVersionDevelopment}}]]
+|}
+
+
+If you want to download latest release go to [https://sourceforge.net/projects/doublecmd/files Double Commander download page].
+
+If you find any bugs please report to our [https://doublecmd.sourceforge.io/mantisbt/set_project.php?project_id=1 bugtracker] or discuss them on the [https://doublecmd.sourceforge.io/forum/viewforum.php?f=6 forum].
+
+More info on development can be found on the [[Development]] page.
+
+== Releases ==
+
+=== 0.3 alpha ===
+Released on 26.12.2007.
+
+=== 0.3.5 alpha ===
+Released on 17.04.2008.
+
+=== 0.4.0 beta ===
+Released on 28.02.2009.
+
+=== 0.4.5 beta ===
+Released on 10.01.2010.
+
+=== 0.4.5.1 beta ===
+Released on 22.02.2010.
+
+=== 0.4.5.2 beta ===
+Released on 21.08.2010.
+
+=== 0.5 beta ===
+Released on 29.08.2011.
+
+In development this version was named 0.4.6.
+
+Lazarus 0.9.30 and FPC 2.4.2 is required to build.
+
+=== 0.5.1 beta ===
+Released on 09.10.2011.
+
+Lazarus 0.9.30 and FPC 2.4.2 is required to build.
+
+=== 0.5.2 beta ===
+Released on 17.12.2011.
+
+Lazarus 0.9.30 and FPC 2.4.4 is required to build.
+
+=== 0.5.3 beta ===
+Released on 14.01.2012.
+
+Lazarus 0.9.30 and FPC 2.4.4 is required to build.
+
+=== 0.5.4 beta ===
+Released on 01.04.2012.
+
+Lazarus 0.9.30 and FPC 2.4.4 is required to build.
+
+=== 0.5.5 beta ===
+Released on 29.06.2013. [[Changes in version 0.5.5|List of changes]].
+
+Lazarus 1.0.10 and FPC 2.6.0 is required to build.
+
+=== 0.5.6 beta ===
+Released on 20.07.2013.
+
+Lazarus 1.0.10 and FPC 2.6.0 is required to build.
+
+=== 0.5.7 beta ===
+Released on 22.09.2013.
+
+Lazarus 1.0.10 and FPC 2.6.0 is required to build.
+
+=== 0.5.8 beta ===
+Released on 28.12.2013.
+
+Lazarus 1.0.10 and FPC 2.6.0 is required to build.
+
+=== 0.5.9 beta ===
+Released on 23.03.2014.
+
+Lazarus 1.0.10 and FPC 2.6.0 is required to build.
+
+=== 0.5.10 beta ===
+Released on 12.05.2014.
+
+Lazarus 1.0.14 and FPC 2.6.2 is required to build.
+
+=== 0.5.11 beta ===
+Released on 27.09.2014.
+
+Lazarus 1.0.14 and FPC 2.6.2 is required to build.
+
+=== 0.6.0 beta ===
+Released on 08.02.2015. [[Changes in version 0.6.0|List of changes]].
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.6.1 beta ===
+Released on 28.03.2015.
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.6.2 beta ===
+Released on 10.05.2015.
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.6.3 beta ===
+Released on 13.06.2015.
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.6.4 beta ===
+Released on 12.07.2015.
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.6.5 beta ===
+Released on 16.08.2015.
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.6.6 beta ===
+Released on 11.10.2015.
+
+Lazarus 1.2.4 and FPC 2.6.4 is required to build.
+
+=== 0.7.0 beta ===
+Released on 13.03.2016. [[Changes in version 0.7.0|List of changes]].
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.1 beta ===
+Released on 27.03.2016.
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.2 beta ===
+Released on 21.05.2016.
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.3 beta ===
+Released on 02.07.2016.
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.4 beta ===
+Released on 20.08.2016.
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.5 beta ===
+Released on 10.09.2016.
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.6 beta ===
+Released on 29.10.2016. [https://doublecmd.sourceforge.io/mantisbt/changelog_page.php?version_id=47 List of changes].
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.7 beta ===
+Released on 24.12.2016. [https://doublecmd.sourceforge.io/mantisbt/changelog_page.php?version_id=48 List of changes].
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.7.8 beta ===
+Released on 24.02.2017. [https://doublecmd.sourceforge.io/mantisbt/changelog_page.php?version_id=49 List of changes].
+
+Lazarus 1.4.2 and FPC 2.6.4 is required to build.
+
+=== 0.8.0 beta ===
+Released on 10.12.2017. [[Changes in version 0.8.0|List of changes]].
+
+Lazarus 1.6.4 and FPC 3.0.0 is required to build.
+
+=== 0.8.1 beta ===
+Released on 23.12.2017. [https://doublecmd.sourceforge.io/mantisbt/changelog_page.php?version_id=50 List of changes].
+
+Lazarus 1.6.4 and FPC 3.0.0 is required to build.
+
+== Development versions ==
+
+=== {{DCVersionDevelopment}} ===
+
+This is the current development version. The code is stored in [{{DCVersionDevelopmentSvnView}} SVN trunk].
+
+Check the [[Changes in version 0.9.0|list of upcoming changes]] in this version.
+
+<strike>If you want to try this version nightly snapshots are available [https://doublecmd.sourceforge.io/site/eng/snapshots.html here], updated daily. There are builds for Windows, Linux-QT and Linux-GTK2.</strike>
+
+Alternative builds for Windows are provided
+[https://doublecmd.sourceforge.io/snapshots here].
+
+Gentoo users can find ebuild
+[https://github.com/Yuego/overlay/tree/master/app-misc/double-commander here] (see [http://doublecmd.sourceforge.net/forum/viewtopic.php?f=8&t=1833 forum post] in Russian).
+
+Alternative builds for Linux are provided
+[https://github.com/takiz/Doublecmd-nightly here] (see [https://doublecmd.sourceforge.io/forum/viewtopic.php?f=8&t=1638 forum post] in Russian).
+
+Builds for Mac OS X are provided [http://postpersonality.ru/dc-nightly/ here] (see [https://doublecmd.sourceforge.io/forum/viewtopic.php?f=8&t=693 forum post] in Russian).
+
+For Linux there are [[Repositories Linux|repositories]] set up which you can use to update Double Commander using your distribution's package manager.
