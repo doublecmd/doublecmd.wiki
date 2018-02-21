@@ -1,0 +1,7 @@
+Here are some alternative graphics for Double Commander made by users.
+
+== Icons ==
+
+# [http://doublecmd.sourceforge.net/forum/viewtopic.php?f=8&t=121&hilit=svg&start=60#p2019 forum post], [http://vovchynets.if.ua/files/png.zip direct link]
+# [http://doublecmd.sourceforge.net/forum/viewtopic.php?f=8&t=121&hilit=svg&start=80#p3631 forum post], [http://gnome-look.org/content/show.php/Double+Commander+Icon?content=124227 direct link]
+# [http://doublecmd.sourceforge.net/forum/viewtopic.php?f=8&t=121&hilit=svg&start=20#p1512 forum post], [http://s58.radikal.ru/i161/0908/77/cd797d163412.png direct link]
