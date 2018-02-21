@@ -11,7 +11,7 @@ See Double Commander in action in the [https://doublecmd.sourceforge.io/static_g
 == Where to start ==
 
 * Download
-:Go to [https://sourceforge.net/projects/doublecmd/files Double Commander download page] to download the latest relase.
+:Go to [https://sourceforge.net/p/doublecmd/wiki/Download Double Commander download page] to download the latest relase.
 
 :You can check the latest version on the [[Versions]] page.
 :See if Double Commander is supported for your platform on the [[Supported platforms]] page.  
