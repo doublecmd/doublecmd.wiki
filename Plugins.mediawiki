@@ -134,7 +134,7 @@ The given plug-in allows to look through Web-pages (*.htm, *.html). It is based 
 
 Image viewer plugin (requires gtkimageview).
 
-Supported formats (all image formats supported by GdkPixbuf):
+Supported formats (all image formats supported by GdkPixbuf, the list can be differ on your system):
 
 * xpm, xbm, tif, tiff, targa, tga, svg.gz, svgz, svg, qif, qtif, ppm, pgm, pbm, pnm, png, jpg, jpe, jpeg, jpf, j2k, jpx, jpc, jp2, cur, ico, icns, gif, bmp, ani
 
