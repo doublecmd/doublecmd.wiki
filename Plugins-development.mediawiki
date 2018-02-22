@@ -5,4 +5,4 @@ Double Commander uses [http://www.ghisler.com/ Total Commander] plugin API, so y
 * [http://ghisler.fileburst.com/content/contentpluginhelp2.1.zip WDX] - Writing content plugins
 * [http://ghisler.fileburst.com/fsplugins/fspluginhelp2.1.zip WFX] - Writing file system plugins
 * [http://ghisler.fileburst.com/lsplugins/listplughelp2.0.zip WLX] - Writing lister plugins
-But use header files from Double Commander [http://doublecmd.svn.sourceforge.net/viewvc/doublecmd/trunk/sdk.tar.gz?view=tar SDK].
+But use header files from Double Commander [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/sdk SDK].
