@@ -130,8 +130,20 @@ The given plug-in allows to look through Web-pages (*.htm, *.html). It is based 
 
 [https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/wlxwebkit Source]
 
+=== gtkimgview ===
+
+Image viewer plugin.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/gtkimgview Source]
+
 === gtksourceview ===
 
 Displays source code files with syntax highlighting.
 
 [https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/gtksourceview Source]
+
+=== zathura ===
+
+Displays pdf, djvu, postscipt, cbr (requires [https://pwmt.org/projects/zathura zathura]).
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/zathura Source]
