@@ -66,6 +66,14 @@ Font info WDX plugin for Total and Double Commanders.
 
 [https://github.com/danpla/wdx_fontinfo Source]
 
+=== SimpleChecksum ===
+
+Plugin is able to calculate and display hash values for any file.
+Supported algorithms: CRC32, MD5, SHA1, SHA256 and SHA512.
+Can be used to search files by hash value.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/simplechecksum Source]
+
 === SimpleFileInfo ===
 
 A small wdx-plugin for Double Commander which provides additional information about the file via libmagic and stat.
@@ -145,6 +153,12 @@ Supported formats (all image formats supported by GdkPixbuf, the list can be dif
 Displays source code files with syntax highlighting.
 
 [https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/gtksourceview Source]
+
+=== mpv ===
+
+Media player plugin (requires mpv).
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wlx/mpv Source]
 
 === zathura ===
 
