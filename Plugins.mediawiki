@@ -66,6 +66,12 @@ Font info WDX plugin for Total and Double Commanders.
 
 [https://github.com/danpla/wdx_fontinfo Source]
 
+=== MediaInfo ===
+
+MediaInfo plugin is a convenient unified display of the most relevant technical and tag data for video and audio files. Requires MediaInfo and Lua libraries.
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/mediainfo Source]
+
 === SimpleChecksum ===
 
 Plugin is able to calculate and display hash values for any file.
