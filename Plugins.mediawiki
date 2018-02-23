@@ -54,6 +54,12 @@ by another.
 
 [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wdx/textline Source]
 
+=== translitwdx ===
+
+Plugin may be used to transliterate Russian words with english characters. It can be very useful for multirename purposes. Requires Lua library.
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/translitwdx Source]
+
 === xpi_wdx ===
 
 It is destined to obtaining the information from xpi- and jar-files in which extensions and themes for Gecko-based applications (Firefox, Thunderbird, etc.) are distributed.
