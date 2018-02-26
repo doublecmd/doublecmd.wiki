@@ -197,7 +197,7 @@ Lazarus 1.6.4 and FPC 3.0.0 is required to build.
 
 === 0.9.0 alpha ===
 
-This is the current development version. The code is stored in [{{DCVersionDevelopmentSvnView}} SVN trunk].
+This is the current development version. The code is stored in [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk SVN trunk].
 
 Check the [[Changes in version 0.9.0|list of upcoming changes]] in this version.
 
