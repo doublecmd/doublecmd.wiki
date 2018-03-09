@@ -1,0 +1,2 @@
+== New features and changes ==
+* Sorting by content plugins columns
