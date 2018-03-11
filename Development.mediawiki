@@ -22,9 +22,8 @@ To build Double Commander on Linux you need to have development versions of a fe
 
  libdbus-1-dev
  libglib2.0-dev
- libncurses5-dev
  libx11-dev
- libgtk-2.0-dev     (only GTK2)
+ libgtk2.0-dev      (only GTK2)
  libqt4pas-dev      (only Qt4)
  libqt5pas-dev      (only Qt5)
 
