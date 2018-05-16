@@ -5,3 +5,5 @@
 * FTP plugin: public key authentication (SSH)
 * FTP plugin: proxy support (SOCKS 4/5, HTTP CONNECT)
 * FTP plugin: execute commands from command line (SSH)
+* Synchronize dirs: multi item selection
+* Synchronize dirs: synchronize only selected items (in file panel)
