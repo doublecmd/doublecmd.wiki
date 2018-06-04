@@ -196,7 +196,7 @@ Lazarus 1.6.4 and FPC 3.0.0 is required to build.
 === 0.8.3 beta ===
 Released on 03.06.2018. [https://doublecmd.sourceforge.io/mantisbt/changelog_page.php?version_id=53 List of changes].
 
-Lazarus 1.6.4 and FPC 3.0.0 is required to build.
+Lazarus 1.8.2 and FPC 3.0.0 is required to build.
 
 == Development versions ==
 
