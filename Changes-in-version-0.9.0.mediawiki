@@ -1,6 +1,7 @@
 == New features and changes ==
 * Sorting by content plugins columns
 * Custom columns in file system plugins
+* Calculate and verify BLAKE2b, BLAKE2bp hash
 * FTP plugin: SSH+SCP protocol support
 * FTP plugin: public key authentication (SSH)
 * FTP plugin: proxy support (SOCKS 4/5, HTTP CONNECT)
