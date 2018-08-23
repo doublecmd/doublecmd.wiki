@@ -92,6 +92,18 @@ A small wdx-plugin for Double Commander which provides additional information ab
 
 [https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/simplefileinfo Source]
 
+=== desktop_entry ===
+
+Reads data from the .desktop shortcut sections for hints and search.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/desktop_entry Source]
+
+=== emptydir ===
+
+Plugin for checking whether directory is empty. Can be used for highlighting or searching.
+
+[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/emptydir Source]
+
 == File System ==
 
 === Android ADB ===
