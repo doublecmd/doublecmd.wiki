@@ -1,8 +1,8 @@
 == New features and changes ==
 * Sorting by content plugins columns
 * Custom columns in file system plugins
-* Speed up SHA256/SHA512 using SSSE3 (x86_64)
 * Calculate and verify BLAKE2b, BLAKE2bp hash
+* Speed up SHA256/SHA512 using SSSE3 (x86_64)
 * Speed up BLAKE2s, BLAKE2sp using SSE2 (x86_64)
 * FTP plugin: SSH+SCP protocol support
 * FTP plugin: public key authentication (SSH)
