@@ -1,3 +1,5 @@
+== Backward incompatible changes ==
+* Configuration option <code>UseConfigInProgramDir</code> is obsolete, portable version use <code>doublecmd.inf</code> file instead
 == New features and changes ==
 * Sorting by content plugins columns
 * Custom columns in file system plugins
@@ -10,3 +12,4 @@
 * FTP plugin: execute commands from command line (SSH)
 * Synchronize dirs: multi item selection
 * Synchronize dirs: synchronize only selected items (in file panel)
+* SevenZip plugin: external codecs support
