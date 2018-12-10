@@ -3,6 +3,7 @@
 == New features and changes ==
 * Sorting by content plugins columns
 * Custom columns in file system plugins
+* Compare by content in overwrite dialog
 * Calculate and verify BLAKE2b, BLAKE2bp hash
 * Speed up SHA256/SHA512 using SSSE3 (x86_64)
 * Speed up BLAKE2s, BLAKE2sp using SSE2 (x86_64)
@@ -16,3 +17,4 @@
 * Show the processes which lock the file from deletion (Windows)
 * Hash benchmark command
 * Lua - added [https://doublecmd.github.io/doc/en/lua.html#libraryutf8 UTF-8 library]
+* Lua 5.2 - 5.3 support
