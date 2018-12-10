@@ -12,4 +12,7 @@
 * FTP plugin: execute commands from command line (SSH)
 * Synchronize dirs: multi item selection
 * Synchronize dirs: synchronize only selected items (in file panel)
-* SevenZip plugin: external codecs support
+* SevenZip plugin: external codecs support (Windows)
+* Show the processes which lock the file from deletion (Windows)
+* Hash benchmark command
+* Lua - added [https://doublecmd.github.io/doc/en/lua.html#libraryutf8 UTF-8 library]
