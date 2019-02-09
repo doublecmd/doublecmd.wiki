@@ -3,10 +3,10 @@
 
 {|class="wikitable" cellspacing=0 cellpadding="20" style="border: 1px solid;"
 | Latest release
-| [[Versions#084-beta|0.8.4 beta]]
+| [[Versions#090-beta|0.9.0 beta]]
 |-
 | style="border-top: 1px solid black;" | Current development version
-| style="border-top: 1px solid black;" | [[Versions#090-alpha|0.9.0 alpha]]
+| style="border-top: 1px solid black;" | [[Versions#100-alpha|1.0.0 alpha]]
 |}
 
 
@@ -203,13 +203,18 @@ Released on 18.08.2018. [https://doublecmd.sourceforge.io/mantisbt/changelog_pag
 
 Lazarus 1.8.2 and FPC 3.0.0 is required to build.
 
+=== 0.9.0 beta ===
+Released on 09.02.2019. [[Changes in version 0.9.0|List of changes]].
+
+Lazarus 1.8.4 and FPC 3.0.4 is required to build.
+
 == Development versions ==
 
-=== 0.9.0 alpha ===
+=== 1.0.0 alpha ===
 
 This is the current development version. The code is stored in [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk SVN trunk].
 
-Check the [[Changes in version 0.9.0|list of upcoming changes]] in this version.
+Check the [[Changes in version 1.0.0|list of upcoming changes]] in this version.
 
 <strike>If you want to try this version nightly snapshots are available [https://doublecmd.sourceforge.io/site/eng/snapshots.html here], updated daily. There are builds for Windows, Linux-QT and Linux-GTK2.</strike>
 
