@@ -3,7 +3,7 @@
 
 {|class="wikitable" cellspacing=0 cellpadding="20" style="border: 1px solid;"
 | Latest release
-| [[Versions#090-beta|0.9.0 beta]]
+| [[Versions#091-beta|0.9.1 beta]]
 |-
 | style="border-top: 1px solid black;" | Current development version
 | style="border-top: 1px solid black;" | [[Versions#100-alpha|1.0.0 alpha]]
@@ -205,6 +205,11 @@ Lazarus 1.8.2 and FPC 3.0.0 is required to build.
 
 === 0.9.0 beta ===
 Released on 09.02.2019. [[Changes in version 0.9.0|List of changes]].
+
+Lazarus 1.8.4 and FPC 3.0.4 is required to build.
+
+=== 0.9.1 beta ===
+Released on 16.02.2019. [https://doublecmd.sourceforge.io/mantisbt/changelog_page.php?version_id=55 List of changes].
 
 Lazarus 1.8.4 and FPC 3.0.4 is required to build.
 
