@@ -147,6 +147,7 @@ Hadoop HDFS Double Commander / Tux Commander file system plugin.
 Wfx plugin for Total/Double commander for cloud storages (Dropbox, Google Drive, Yandex Disk).
 
 [https://github.com/ivanenko/cloud_storage Source]
+[https://doublecmd.sourceforge.io/forum/viewtopic.php?f=5&p=27006 Forum]
 
 === ydisk_commander ===
 
