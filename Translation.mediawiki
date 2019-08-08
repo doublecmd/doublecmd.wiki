@@ -47,8 +47,8 @@ Translate the renamed file as instructed in the [[#Editing the language file|sec
 
 If a translation to your language already exists then you will need to download it in order to edit it. Find your language file in appropriate version:
 
-* [{{DCVersionLatestReleaseSvn}}/language/ latest release {{DCVersionLatestRelease}}]
-* [{{DCVersionDevelopmentSvn}}/language/ development version]
+* [https://sourceforge.net/p/doublecmd/code/HEAD/tree/branches/0.9/language/ latest release]
+* [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/language/ development version]
 
 It is best to contact the previous translator first so that you can discuss the changes or if you don't agree with some translations. Last translator e-mail should be written at the beginning of each <code>po</code> file.
 
