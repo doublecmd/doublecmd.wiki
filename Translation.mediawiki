@@ -101,3 +101,35 @@ You should change:
 * <code>PO-Revision-Date</code> to the date you last updated the translation
 * <code>Last-Translator</code> or <code>Language-Team</code> to your name and e-mail address, so that other people can contact you if they want to update the translation or spot any mistakes
 * <code>X-Poedit-Language</code> to the name of your language in English
+
+== About fuzzy entries (fuzzy translation) ==
+
+Each PO file entry may have a set of attributes, which are qualities given a name and explicitly associated with the translation, using a special system comment. One of these attributes has the name fuzzy, and entries having this attribute are said to have a fuzzy translation.
+If translated entry have attribute fuzzy then programs ignore this entry and it means that entry require revision by the translator.
+
+For example:
+<pre>
+#: tfrmoptionsfilesviews.lblnewfilesposition.caption
+#, fuzzy
+#| msgid "&Insert new files"
+msgid "&Insert new files:"
+msgstr "Neue Date&ien einfügen"
+</pre>
+
+where
+* <code>#, fuzzy</code> - attribute fuzzy,
+* <code>msgid "&Insert new files:"</code> - new string, used at this moment,
+* <code>#| msgid "&Insert new files"</code> - previous variant (not necessary),
+* <code>msgstr "Neue Date&ien einfügen"</code> - previous variant of translation.
+
+If you use a special program for PO-file editing (like as POEdit) then you need just to correct translation and save file, but if you use usual or advanced text editor and edit manually then you need:
+* fix translation in msgstr "...";
+* delete fuzzy-marker;
+* delete previous variant (if exists).
+
+Result for our example:
+<pre>
+#: tfrmoptionsfilesviews.lblnewfilesposition.caption
+msgid "&Insert new files:"
+msgstr "Neue Date&ien einfügen:"
+</pre>
