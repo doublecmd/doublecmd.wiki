@@ -1,0 +1,3 @@
+== New features and changes ==
+* Execute file operations with elevation (as administrator)
+* Synchronize dirs: delete selected items
