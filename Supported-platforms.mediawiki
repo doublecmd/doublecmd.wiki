@@ -1,34 +1,32 @@
 Double Commander supports several platforms and operating systems, both 32-bit and 64-bit.
 
-== Windows XP/Vista/7/8/8.1/10 ==
+== Windows ==
 
-Works on all six OSes.
+Works on Windows XP/Vista/7/8/8.1/10.
 
 == GNU/Linux ==
 
-Double Commander uses GTK2 or QT4 libraries on Linux. There are separately compiled versions for each library.
+Double Commander uses GTK2, Qt4 or Qt5 libraries on Linux. There are separately compiled versions for each library.
 
 === GTK2 ===
 
 You need at least GTK 2.12 for Double Commander to work.
 
-=== QT4 ===
-* For DC v0.5.0 and up you need at least QT 4.5; QT 4.7 or higher is recommended.
+=== Qt4 ===
+* For DC v0.5.0 and up you need at least Qt 4.5; Qt 4.7 or higher is recommended.
 
-To use QT4 version you also need Pascal QT bindings called libQt4Pas. Check if your distribution does not already supply it; the library is also shipped with each DC release.
+To use Qt4 version you also need Pascal Qt bindings called libQt4Pas. Check if your distribution does not already supply it; the library is also shipped with each DC release.
 You can download it from [http://users.telenet.be/Jan.Van.hijfte/qtforfpc/fpcqt4.html FPC Qt4 Binding page].
-Note that if you use QT 4.7 or higher you need to use <pre>V2.5 (Qt 4.5.X, compatible till Qt 4.8.X)</pre> Otherwise you will get frequent crashes if your processor supports SSE2 instructions.
+Note that if you use Qt 4.7 or higher you need to use <pre>V2.5 (Qt 4.5.X, compatible till Qt 4.8.X)</pre> Otherwise you will get frequent crashes if your processor supports SSE2 instructions.
 
 == Mac OS X ==
 
 Reported as working. The development for this operating system is limited, so if you find any problems patches are welcome. Also testing it would be helpful.
 
-Double Commander uses Carbon or Qt4 (Cocoa) libraries on Mac OS X. There are separately compiled versions for each library. 
+Double Commander uses Cocoa or Qt4 (Cocoa) libraries on Mac OS X. There are separately compiled versions for each library. 
 
 Nightly builds of the development version {{DCVersionDevelopment}} are available here (updated daily):
- http://postpersonality.ru/dc-nightly/
-
-See also [https://doublecmd.sourceforge.io/forum/viewtopic.php?f=8&t=693 this post] on the forum.
+ https://doublecmd.sourceforge.io/site/eng/snapshots.html
 
 == FreeBSD ==
 
