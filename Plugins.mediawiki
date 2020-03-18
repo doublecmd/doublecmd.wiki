@@ -116,12 +116,6 @@ Folder search by size.
 
 [https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/calcsize Source]
 
-=== poppler_info ===
-
-Basic information about pdf (requires: poppler, glib).
-
-[https://github.com/j2969719/doublecmd-plugins/tree/master/plugins/wdx/poppler_info Source]
-
 === gunixmounts ===
 
 Mount points (for highlighting through the search pattern, requires gio).
