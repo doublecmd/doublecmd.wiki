@@ -4,5 +4,6 @@
 * Synchronize dirs: show real progress
 * Middle toolbar (between panels)
 * Speed-up JPEG loading via libjpeg-turbo
+* Find files - search duplicates
 * Search in archive from archive
 * Flat view (selected only)
