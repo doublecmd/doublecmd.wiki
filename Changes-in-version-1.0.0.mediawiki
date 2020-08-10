@@ -1,6 +1,7 @@
 == New features and changes ==
 * Execute file operations with elevation (as administrator)
 * Synchronize dirs: delete selected items
+* Synchronize dirs: show real progress
 * Middle toolbar (between panels)
 * Speed-up JPEG loading via libjpeg-turbo
 * Search in archive from archive
