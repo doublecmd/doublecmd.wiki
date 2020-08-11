@@ -5,6 +5,7 @@
 * Synchronize dirs: show real progress
 * Middle toolbar (between panels)
 * Speed-up JPEG loading via libjpeg-turbo
-* Find files: search in archive from archive
+* New supported archive types: ZST, TAR.ZST
+* Find files: search in archive from archive (wcx plugins)
 * Find files: search duplicates
 * Flat view (selected only)
