@@ -7,7 +7,9 @@
 * Calculate and verify BLAKE3 hash
 * Speed-up BLAKE2s, BLAKE2b using AVX (x86_64)
 * Speed-up JPEG loading via libjpeg-turbo
+* Speed-up JPEG loading via GDI+ (Win)
 * New supported archive types: ZST, TAR.ZST
 * Find files: search in archive from archive (wcx plugins)
 * Find files: search duplicates
 * Flat view (selected only)
+* New Viewer toolbar design
