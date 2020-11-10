@@ -11,5 +11,5 @@
 * New supported archive types: ZST, TAR.ZST
 * Find files: search in archive from archive (wcx plugins)
 * Find files: search duplicates
+* Viewer: new toolbar design
 * Flat view (selected only)
-* New Viewer toolbar design
