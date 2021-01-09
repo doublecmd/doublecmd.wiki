@@ -25,7 +25,7 @@ Reported as working. The development for this operating system is limited, so if
 
 Double Commander uses Cocoa or Qt4 (Cocoa) libraries on Mac OS X. There are separately compiled versions for each library. 
 
-Nightly builds of the development version {{DCVersionDevelopment}} are available here (updated daily):
+Nightly builds of the development version are available here (updated daily):
  https://doublecmd.sourceforge.io/site/eng/snapshots.html
 
 == FreeBSD ==
