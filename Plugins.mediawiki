@@ -5,6 +5,8 @@ so under Microsoft Windows you can use [http://totalcmd.net plugins from Total C
 
 Below you can find some official and third-party plugins written or ported to Linux (FreeBSD, macOS).
 
+Also you can see [https://github.com/j2969719/doublecmd-plugins additions for Double Commander] by '''j2969719'''.
+
 == Content plugins ==
 
 
