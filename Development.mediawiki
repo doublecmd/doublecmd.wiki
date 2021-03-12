@@ -43,19 +43,11 @@ If you don't have <code>libQt5Pas</code> in your distribution you can download i
 
 == Getting the source code ==
 
-Double Commander's source code is stored in a [https://sourceforge.net/p/doublecmd/code Subversion repository on Sourceforge].
+Double Commander's source code is stored in a [https://github.com/doublecmd/doublecmd Git repository on GitHub].
 
 To download the current development version use the following command:
 
- svn checkout https://svn.code.sf.net/p/doublecmd/code/trunk doublecmd
-
-To download the latest release use:
-
- svn checkout https://svn.code.sf.net/p/doublecmd/code/branches/0.8 doublecmd
-
-If you want to download everything, including all branches and tags, use:
-
- svn checkout https://svn.code.sf.net/p/doublecmd/code doublecmd
+ git clone https://github.com/doublecmd/doublecmd.git doublecmd
 
 == Building from source ==
 
