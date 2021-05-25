@@ -10,6 +10,8 @@
 * Speed-up JPEG loading via GDI+ (Win)
 * New supported archive types: ZST, TAR.ZST
 * Find files: search in archive from archive (wcx plugins)
+* Find files: search text in the office XML documents
 * Find files: search duplicates
 * Viewer: new toolbar design
+* Load thumbnails from *.mp3
 * Flat view (selected only)
