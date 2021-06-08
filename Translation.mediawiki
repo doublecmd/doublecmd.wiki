@@ -29,7 +29,7 @@ Double Commander is currently translated to following languages:
 If there is no translation to your language then you need to download a language template file called <code>doublecmd.po</code>. Depending on which version you want to translate download appropriate <code>po</code> file:
 
 * [https://sourceforge.net/p/doublecmd/code/HEAD/tree/branches/0.9/language/doublecmd.po latest release]
-* [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/language/doublecmd.po development version]
+* [https://raw.githubusercontent.com/doublecmd/doublecmd/master/language/doublecmd.po development version]
 
 Now you need to rename the file to include your language tag as defined by [http://en.wikipedia.org/wiki/IETF_language_tag IETF language tag]. Usually you will only use two-letter language tag maybe followed by two-letter region code.
 
@@ -48,7 +48,7 @@ Translate the renamed file as instructed in the [[#Editing the language file|sec
 If a translation to your language already exists then you will need to download it in order to edit it. Find your language file in appropriate version:
 
 * [https://sourceforge.net/p/doublecmd/code/HEAD/tree/branches/0.9/language/ latest release]
-* [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/language/ development version]
+* [https://github.com/doublecmd/doublecmd/tree/master/language development version]
 
 It is best to contact the previous translator first so that you can discuss the changes or if you don't agree with some translations. Last translator e-mail should be written at the beginning of each <code>po</code> file.
 
