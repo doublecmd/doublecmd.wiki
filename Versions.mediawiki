@@ -262,21 +262,13 @@ Lazarus 2.0.2 and FPC 3.0.4 is required to build.
 
 === 1.0.0 alpha ===
 
-This is the current development version. The code is stored in [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk SVN trunk].
+This is the current development version. The code is stored in a [https://github.com/doublecmd/doublecmd Git repository].
 
 Check the [[Changes in version 1.0.0|list of upcoming changes]] in this version.
 
-<strike>If you want to try this version nightly snapshots are available [https://doublecmd.sourceforge.io/site/eng/snapshots.html here], updated daily. There are builds for Windows, Linux-QT and Linux-GTK2.</strike>
-
-Alternative builds for Windows are provided
-[https://doublecmd.sourceforge.io/snapshots here].
+If you want to try this version snapshots are available [https://doublecmd.sourceforge.io/site/eng/snapshots.php here]. There are builds for Windows, macOS, Linux-Qt5 and Linux-GTK2.
 
 Gentoo users can find ebuild
 [https://github.com/Yuego/overlay/tree/master/app-misc/double-commander here] (see [http://doublecmd.sourceforge.net/forum/viewtopic.php?f=8&t=1833 forum post] in Russian).
-
-Alternative builds for Linux are provided
-[https://github.com/takiz/Doublecmd-nightly here] (see [https://doublecmd.sourceforge.io/forum/viewtopic.php?f=8&t=1638 forum post] in Russian).
-
-Builds for Mac OS X are provided [http://postpersonality.ru/dc-nightly/ here] (see [https://doublecmd.sourceforge.io/forum/viewtopic.php?f=8&t=693 forum post] in Russian).
 
 For Linux there are [[Repositories Linux|repositories]] set up which you can use to update Double Commander using your distribution's package manager.
