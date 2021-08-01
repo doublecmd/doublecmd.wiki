@@ -21,12 +21,12 @@ Note that if you use Qt 4.7 or higher you need to use <pre>V2.5 (Qt 4.5.X, compa
 
 == Mac OS X ==
 
-Reported as working. The development for this operating system is limited, so if you find any problems patches are welcome. Also testing it would be helpful.
+Reported as mostly working. The development for this operating system is limited, so if you find any problems patches are welcome.
 
 Double Commander uses Cocoa or Qt4 (Cocoa) libraries on Mac OS X. There are separately compiled versions for each library. 
 
-Nightly builds of the development version are available here (updated daily):
- https://doublecmd.sourceforge.io/site/eng/snapshots.html
+Nightly builds of the development version are available here:
+ https://doublecmd.sourceforge.io/site/eng/snapshots.php
 
 == FreeBSD ==
 
