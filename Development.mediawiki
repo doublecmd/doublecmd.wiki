@@ -1,9 +1,9 @@
 == Required tools ==
 
-Double Commander is developed with [http://freepascal.org Free Pascal] and [http://lazarus.freepascal.org Lazarus].
+Double Commander is developed with [https://www.freepascal.org Free Pascal] and [https://www.lazarus-ide.org Lazarus].
 
 === Free Pascal Compiler ===
-It is always preferred to use latest [http://freepascal.org/download.var FPC release] to build Double Commander.
+It is always preferred to use latest [https://www.freepascal.org/download.html FPC release] to build Double Commander.
 
 Current development version requires at least FPC 3.0.4.
 
@@ -12,7 +12,7 @@ Each Double Commander release is usually built with latest stable version of Laz
 
 Current development version requires Lazarus 2.0.2 or later. 
 
-We tend to use latest development version of Lazarus from [http://svn.freepascal.org/cgi-bin/viewvc.cgi/trunk/?root=lazarus trunk] so that any regressions that affect Double Commander can be discovered, reported and fixed before next stable Lazarus release and to adapt earlier to any changes in Lazarus. This way you also keep up-to-date with latest bug fixes in Lazarus.
+We tend to use latest development version of Lazarus from [https://gitlab.com/freepascal.org/lazarus/lazarus/-/tree/main Git] so that any regressions that affect Double Commander can be discovered, reported and fixed before next stable Lazarus release and to adapt earlier to any changes in Lazarus. This way you also keep up-to-date with latest bug fixes in Lazarus.
 
 == Required libraries ==
 
