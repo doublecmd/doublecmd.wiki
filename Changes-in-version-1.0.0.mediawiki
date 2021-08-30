@@ -1,8 +1,12 @@
 == New features and changes ==
 * Execute file operations with elevation (as administrator)
+* Separate configuration for header and footer file size formatting
+* Capability to use custom date/time format in the date/time columns
+* Synchronous navigation: synchronous directory changing in both panels
 * Viewer: search using regular expressions
 * Viewer: Explorer preview plugin (Win)
 * Viewer: Windows Media Player plugin (Win)
+* Show overlay icons in the OneDrive folder (Win)
 * Synchronize dirs: delete selected items
 * Synchronize dirs: show real progress
 * Middle toolbar (between panels)
