@@ -1,6 +1,8 @@
 == New features and changes ==
 * Execute file operations with elevation (as administrator)
 * Viewer: search using regular expressions
+* Viewer: Explorer preview plugin (Win)
+* Viewer: Windows Media Player plugin (Win)
 * Synchronize dirs: delete selected items
 * Synchronize dirs: show real progress
 * Middle toolbar (between panels)
