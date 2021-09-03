@@ -130,7 +130,7 @@ Mount points (for highlighting through the search pattern, requires gio).
 
 The ultimate ADB (Android Debug Bridge) file system plugin for Double Commander and Total Commander with extra features.
 
-[http://www.uniqtec.eu/applications/android-adb.html Download]
+[https://www.uniqtec.eu/index.php/android-adb Download]
 
 === hdfs_wfx ===
 
