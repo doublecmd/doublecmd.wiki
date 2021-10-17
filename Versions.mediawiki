@@ -10,9 +10,9 @@
 |}
 
 
-If you want to download latest release go to [https://sourceforge.net/projects/doublecmd/files Double Commander download page].
+If you want to download latest release go to [https://sourceforge.net/p/doublecmd/wiki/Download Double Commander download page].
 
-If you find any bugs please report to our [https://doublecmd.sourceforge.io/mantisbt/set_project.php?project_id=1 bugtracker] or discuss them on the [https://doublecmd.sourceforge.io/forum/viewforum.php?f=6 forum].
+If you find any bugs please report to our [https://github.com/doublecmd/doublecmd/issues bugtracker] or discuss them on the [https://doublecmd.h1n.ru/viewforum.php?f=6 forum].
 
 More info on development can be found on the [[Development]] page.
 
