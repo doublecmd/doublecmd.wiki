@@ -6,7 +6,7 @@
 | [[Versions#100-beta|1.0.0 beta]]
 |-
 | style="border-top: 1px solid black;" | Current development version
-| style="border-top: 1px solid black;" | [[Versions#100-alpha|1.1.0 alpha]]
+| style="border-top: 1px solid black;" | [[Versions#110-alpha|1.1.0 alpha]]
 |}
 
 
