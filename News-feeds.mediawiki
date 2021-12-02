@@ -1,25 +1,22 @@
 The following feeds can be used to stay up-to-date with what's happening with Double Commander.
 
 <table border="1" cellpadding="10" cellspacing="5" frame="hsides" rules="rows">
-<tr><td>
-<big>Released files:</big>
-
-<tt><nowiki>https://sourceforge.net/api/file/index/project-id/188452/mtime/desc/limit/20/rss</nowiki></tt>
-
-You can also choose to monitor specific directory at https://sourceforge.net/projects/doublecmd/files/ by clicking at the little <i>f</i> link at the right-top of the files list.
-</td></tr>
-<tr><td>
-<big>Forum:</big>
-
-<tt><nowiki>http://doublecmd.sourceforge.net/forum/rss.php</nowiki></tt></td></tr>
-<tr><td>
-<big>Subversion activity (source code commits):</big>
-
-<tt><nowiki>http://sourceforge.net/export/rss2_keepsake.php?group_id=188452</nowiki></tt>
-</td></tr>
-<tr><td>
-<big>Bug tracker:</big>
-
-<tt><nowiki>http://doublecmd.sourceforge.net/mantisbt/issues_rss.php</nowiki></tt>
-</td></tr>
+<tr>
+  <td>
+    <big>Forum:</big>
+    <tt><nowiki>https://doublecmd.h1n.ru/rss.php</nowiki></tt>
+  </td>
+</tr>
+<tr>
+  <td>
+    <big>Releases:</big>
+    <tt><nowiki>https://github.com/doublecmd/doublecmd/releases.atom</nowiki></tt>
+  </td>
+</tr>
+<tr>
+  <td>
+    <big>Git activity (source code commits):</big>
+    <tt><nowiki>https://github.com/doublecmd/doublecmd/commits.atom</nowiki></tt>
+  </td>
+</tr>
 </table>
