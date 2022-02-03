@@ -54,7 +54,7 @@ Plugin is intended to show one line of a text file.
 You can select line number and text encoding, you can replace one substring
 by another.
 
-[https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wdx/textline Source]
+[https://github.com/doublecmd/doublecmd/tree/master/plugins/wdx/textline Source]
 
 === translitwdx ===
 
@@ -72,7 +72,7 @@ Get some FictionBook2 (FB2) information. Cross-platform. Requires Lua library.
 
 It is destined to obtaining the information from xpi- and jar-files in which extensions and themes for Gecko-based applications (Firefox, Thunderbird, etc.) are distributed.
 
-[https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wdx/xpi_wdx Source]
+[https://github.com/doublecmd/plugins/tree/master/wdx/xpi_wdx Source]
 
 === wdx_fontinfo ===
 
@@ -178,7 +178,7 @@ ISO plugin for Double Commander (read CD-ROM images).
 
 Treats .torrent files as archives.
 
-[https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/plugins/wcx/torrent Source]
+[https://github.com/doublecmd/doublecmd/tree/master/plugins/wcx/torrent Source]
 
 == Viewer Plugins ==
 
