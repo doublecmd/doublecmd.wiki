@@ -1,0 +1,3 @@
+== New features and changes ==
+* Fully featured built-in terminal
+* Base64 encoder/decoder archiver plugin
