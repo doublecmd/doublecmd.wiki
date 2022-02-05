@@ -37,7 +37,7 @@ if not DanielWroteThis then
 ** ChildSizing
 **: ChildSizing is a simple layout manager which you can use for some automatic alignment of controls, for example a bunch of checkboxes or buttons or when you have a few rows of labels with edit boxes. See [http://wiki.lazarus.freepascal.org/Autosize_/_Layout#Layout Layout] on Lazarus Wiki for detailed explanation on how to use it.
 
-== Commiting to SVN ==
+== Commiting to Git ==
 
 * Use prefixes in commit messages
 ** When adding a new function <pre>ADD: < what has been added ></pre>
