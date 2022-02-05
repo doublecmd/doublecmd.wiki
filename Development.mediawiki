@@ -125,4 +125,4 @@ Currently there is no specific goals list, but some ways you can help:
 
 * If you want to translate Double Commander to your language check the [[Translation]] page.
 
-* If you have ideas for new features or changing existing features head to our [https://doublecmd.sourceforge.io/forum forum] to discuss them or post them on the [https://sourceforge.net/p/doublecmd/mailman/doublecmd-devel mailing list].
+* If you have ideas for new features or changing existing features head to our [https://doublecmd.sourceforge.io/forum forum] to discuss them.
