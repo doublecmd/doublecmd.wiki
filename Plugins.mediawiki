@@ -39,7 +39,7 @@ Supported application specific fields:
  *) Titles and Content fields can be used for search only!
 
 [https://github.com/doublecmd/plugins/tree/master/wdx/ooxml Source]
-[http://totalcmd.net/plugring/office2007_wdx.html Original]
+[https://totalcmd.net/plugring/office2007wdx_64.html Original]
 
 === Similarity ===
 
