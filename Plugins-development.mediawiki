@@ -1,8 +1,27 @@
 == Writing plugins ==
 
 Double Commander uses [http://www.ghisler.com/ Total Commander] plugin API, so you can use documentation from Total Commander for writing plugins:
-* [http://ghisler.fileburst.com/plugins/wcx_ref2.21se_chm.zip WCX] - Writing packer plugins
-* [http://ghisler.fileburst.com/content/contentpluginhelp210se_chm.zip WDX] - Writing content plugins
-* [http://ghisler.fileburst.com/fsplugins/fspluginhelp2.1se_chm.zip WFX] - Writing file system plugins
-* [http://ghisler.fileburst.com/lsplugins/listplughelp2.1_chm.zip WLX] - Writing lister plugins
+
+{|
+|+
+!Type
+!Description
+!Links
+|-
+|WCX
+|Writing packer plugins
+|[https://tinyurl.com/tcwcxapi221se online] [http://ghisler.fileburst.com/plugins/wcx_ref2.21se_chm.zip offline]
+|-
+|WDX
+|Writing content plugins
+|[https://tinyurl.com/tcwdxapi212 online] [http://ghisler.fileburst.com/content/contentpluginhelp210se_chm.zip offline]
+|-
+|WFX
+|Writing file system plugins
+|[https://tinyurl.com/tcwfxapi21se online] [http://ghisler.fileburst.com/fsplugins/fspluginhelp2.1se_chm.zip offline]
+|-
+|WLX
+|Writing lister plugins
+|[https://tinyurl.com/tcwlxapi21 online] [http://ghisler.fileburst.com/lsplugins/listplughelp2.1_chm.zip offline]
+|}
 But use header files from Double Commander [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/sdk SDK].
