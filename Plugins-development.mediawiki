@@ -24,4 +24,4 @@ Double Commander uses [http://www.ghisler.com/ Total Commander] plugin API, so y
 |Writing lister plugins
 |[https://tinyurl.com/tcwlxapi21 online] [http://ghisler.fileburst.com/lsplugins/listplughelp2.1_chm.zip offline]
 |}
-But use header files from Double Commander [https://sourceforge.net/p/doublecmd/code/HEAD/tree/trunk/sdk SDK].
+But use header files from Double Commander [https://github.com/doublecmd/doublecmd/tree/master/sdk SDK].
