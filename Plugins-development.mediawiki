@@ -14,7 +14,7 @@ Double Commander uses [http://www.ghisler.com/ Total Commander] plugin API, so y
 |-
 |WDX
 |Writing content plugins
-|[https://tinyurl.com/tcwdxapi212 online] [http://ghisler.fileburst.com/content/contentpluginhelp210se_chm.zip offline]
+|[https://tinyurl.com/tcwdxapi212 online] [https://ghisler.fileburst.com/content/contentpluginhelp212_chm.zip offline]
 |-
 |WFX
 |Writing file system plugins
