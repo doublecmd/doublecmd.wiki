@@ -1,33 +1,33 @@
-If you find a bug in Double Commander report it to the [http://doublecmd.sourceforge.net/mantisbt/set_project.php?project_id=1 bugtracker].
+If you find a bug in Double Commander report it to the [https://github.com/doublecmd/doublecmd/issues bugtracker].
 
 How to write a bug report:
 
 <ol>
 <li>It is always good to check the latest [[Versions#Development_versions|development version]] to see if the bug hasn't already been fixed.</li>
+<li>Include at least the following information:
+<ul><li>Version of Double Commander (revision and commit if you use development version)</li>
+<li>CPU architecture, operating system version</li>
+<li>Widgetset used, where applicable (for example Linux-GTK2 or Linux-Qt5) and version of the underlying library (for example libQt-5.7.2)</li></ul>
+All needed information is displayed in the About box, for example:
+<pre>
+Double Commander
+Version: 1.1.0 alpha
+Revision: 10308
+Commit: 29cea4708
+Build date: 2022/08/14
+Lazarus: 2.2.3.0
+FPC: 3.2.2
+Platform: i386-Win32-win32/win64
+OS version: Windows 10 21H2 x86_64
+</pre>
+You can copy it using "Copy to clipboard" button. If you include <code>doublecmd.err</code> in the bug report it already includes needed information.
+</li>
 <li>Make a separate report for each issue. It is much easier for developers to track single items, so don't include several issues into one report.</li>
 <li>Write a fairly distinct title of the report, so that it is easier to recognize when looking through the list. Titles such as
 <ul><li>''Crash in Double Commander''</li>
 <li>''Cannot copy file''</li></ul> are not good. Better to specify:
 <ul><li>''Crash when dragging file from panel to the toolbar''</li>
 <li>''File is not copied when "Queue as first" mode is chosen and I press "Start"''</li></ul>
-</li>
-<li>Include at least the following information:
-<ul><li>Version of Double Commander (revision and commit if you use development version)</li>
-<li>CPU architecture, operating system version</li>
-<li>Widgetset used, where applicable (for example Linux-GTK2 or Linux-Qt5) and version of the underlying library (for example libQt-5.7.2)</li></ul>
-All needed information is displayed when Double Commander is run from console, for example:
-<pre>
-Starting Double Commander
-Double Commander 1.1.0 alpha
-Revision: 10308
-Commit: 29cea4708
-Build: 2022/08/14
-Lazarus: 2.2.3.0
-Free Pascal: 3.2.2
-Platform: i386-Win32-win32/win64
-System: Windows 10 21H2 x86_64
-</pre>
-or in the About box. If you include <code>doublecmd.err</code> in the bug report it already includes needed information.
 </li>
 <li>Explain how to reproduce the bug. Without being able to reproduce the bug it is not likely that it will be fixed. This is especially needed on platforms where the development is limited (like x86_64 architecture for example).</li>
 <li>
