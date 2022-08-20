@@ -12,19 +12,20 @@ How to write a bug report:
 <li>''File is not copied when "Queue as first" mode is chosen and I press "Start"''</li></ul>
 </li>
 <li>Include at least the following information:
-<ul><li>Version of Double Commander (SVN revision if you use development version)</li>
+<ul><li>Version of Double Commander (revision and commit if you use development version)</li>
 <li>CPU architecture, operating system version</li>
-<li>Widgetset used, where applicable (for example Linux-GTK2 or Linux-QT4) and version of the underlying library (for example libQT-4.7.2)</li></ul>
+<li>Widgetset used, where applicable (for example Linux-GTK2 or Linux-Qt5) and version of the underlying library (for example libQt-5.7.2)</li></ul>
 All needed information is displayed when Double Commander is run from console, for example:
 <pre>
 Starting Double Commander
-Double Commander 0.4.6 alpha
-Revision: 3427
-Build: 2011/03/18
-Lazarus: 0.9.30.1-29876
-Free Pascal: 2.5.1
+Double Commander 1.1.0 alpha
+Revision: 10308
+Commit: 29cea4708
+Build: 2022/08/14
+Lazarus: 2.2.3.0
+Free Pascal: 3.2.2
 Platform: i386-Win32-win32/win64
-System: Windows XP SP3
+System: Windows 10 21H2 x86_64
 </pre>
 or in the About box. If you include <code>doublecmd.err</code> in the bug report it already includes needed information.
 </li>
