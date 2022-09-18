@@ -299,7 +299,7 @@ Released on 11.09.2022. [https://github.com/doublecmd/doublecmd/milestone/7?clos
 Lazarus 2.2.0 and FPC 3.2.0 is required to build.
 
 === 1.0.8 ===
-Released on 18.09.2022. [https://github.com/doublecmd/doublecmd/milestone/8?closed=1 List of changes].
+Released on 18.09.2022. [https://github.com/doublecmd/doublecmd/commits/v1.0.x?since=2022-09-11&until=2022-09-18 Full list of changes].
 
 Lazarus 2.2.0 and FPC 3.2.0 is required to build.
 
