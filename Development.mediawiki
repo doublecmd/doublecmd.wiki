@@ -56,14 +56,15 @@ To download the current development version use the following command:
 If you want to use Lazarus IDE to develop Double Commander, first you have to install a few additional components all of which reside in <code>components</code> directory of DC sources. You must open each <code>.lpk</code> package file:
 
  chsdet/chsdet.lpk
- CmdLine/cmdbox.lpk
+ CmdLine/cmdbox.lpk (doublecmd < 1.1)
  multithreadprocs/multithreadprocslaz.lpk
  dcpcrypt/dcpcrypt.lpk
  doublecmd/doublecmd_common.lpk
  KASToolBar/kascomp.lpk
  gifanim/pkg_gifanim.lpk
- synunihighlighter/synuni.lpk (doublecmd >= 0.8)
+ synunihighlighter/synuni.lpk
  viewer/viewerpackage.lpk
+ virtualterminal/virtualterminal.lpk (doublecmd >= 1.1)
 
 and install it into Lazarus (menu: Package -> Open package file (.lpk) -> Browse to needed .lpk file -> Press "Install", if "Install" disabled then press "Compile" instead). Choose "No" when asked for rebuilding Lazarus after each package then rebuild Lazarus when you have installed all of them.
 
@@ -77,12 +78,12 @@ First you need the <code>lazbuild</code> utility of Lazarus to be somewhere in y
 
 Execute the script to start the build process. Make sure you use <code>beta</code> parameter if you're building for the first time, so that also components and plugins are built:
 
- > build.bat beta
+ > build.bat release
 
 or alternatively without plugins
 
  > build.bat components
- > build.bat default
+ > build.bat doublecmd
 
 === From command line (Linux, FreeBSD, macOS) ===
 
@@ -90,18 +91,18 @@ Use <code>build.sh</code> script to build DC on Linux, FreeBSD or macOS.
 
 First you need the <code>lazbuild</code> utility of Lazarus to be somewhere in your PATH and if you installed a Lazarus package it should already be there. Otherwise you need to edit the build script and change the <code>lazbuild</code> variable to point to it.
 
-On Linux three widgetsets are supported: GTK2, Qt4 and Qt5 (only with DC 0.8 and Lazarus 1.8). You can choose one by setting <code>lcl</code> environment variable before executing the script to either <code>gtk2</code> or <code>qt</code> or <code>qt5</code>, for example:
+On Linux three widgetsets are supported: GTK2, Qt4 and Qt5. You can choose one by setting <code>lcl</code> environment variable before executing the script to either <code>gtk2</code> or <code>qt</code> or <code>qt5</code>, for example:
 
- $ lcl=qt ./build.sh beta
+ $ lcl=qt5 ./build.sh release
 
 Execute the script to start the build process. Make sure you use <code>beta</code> parameter if you're building for the first time, so that also components and plugins are built:
 
- $ ./build.sh beta
+ $ ./build.sh release
 
 or alternatively without plugins
 
  $ ./build.sh components
- $ ./build.sh default
+ $ ./build.sh doublecmd
 
 == Supported platforms/operating systems ==
 
