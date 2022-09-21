@@ -47,7 +47,7 @@ Translate the renamed file as instructed in the [[#Editing the language file|sec
 
 If a translation to your language already exists then you will need to download it in order to edit it. Find your language file in appropriate version:
 
-* [https://sourceforge.net/p/doublecmd/code/HEAD/tree/branches/0.9/language/ latest release]
+* [https://github.com/doublecmd/doublecmd/tree/v1.0.x/language latest release]
 * [https://github.com/doublecmd/doublecmd/tree/master/language development version]
 
 It is best to contact the previous translator first so that you can discuss the changes or if you don't agree with some translations. Last translator e-mail should be written at the beginning of each <code>po</code> file.
@@ -83,7 +83,7 @@ Incorrect translation is:
 When you are done translating please also update the header at the top of the file (<strong>poedit</strong> might do it for you if you set it up accordingly). Here is an example of a header:
 
 <pre>
-"Project-Id-Version: Double Commander 0.5.5 alpha\n"
+"Project-Id-Version: Double Commander 1.1.0 alpha\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2008-01-17 23:08+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -92,7 +92,7 @@ When you are done translating please also update the header at the top of the fi
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-Language: English\n"
+"X-Native-Language: English\n"
 </pre>
 
 You should change:
@@ -100,7 +100,7 @@ You should change:
 * <code>Project-Id-Version</code> to the version of Double Commander the translation is for
 * <code>PO-Revision-Date</code> to the date you last updated the translation
 * <code>Last-Translator</code> or <code>Language-Team</code> to your name and e-mail address, so that other people can contact you if they want to update the translation or spot any mistakes
-* <code>X-Poedit-Language</code> to the name of your language in English
+* <code>X-Native-Language</code> to the name of your language at your language
 
 == About fuzzy entries (fuzzy translation) ==
 
