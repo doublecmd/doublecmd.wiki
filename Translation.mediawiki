@@ -41,7 +41,7 @@ Rename the file by adding the language tag in between <code>doublecmd</code> and
 
  doublecmd.po -> doublecmd.en_US.po
 
-Translate the renamed file as instructed in the [[#Editing the language file|section below]].
+Translate the renamed file as instructed in the [[Translation#Editing the language file|section below]].
 
 == Updating existing translation ==
 
