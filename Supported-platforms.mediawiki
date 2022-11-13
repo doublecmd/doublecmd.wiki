@@ -6,18 +6,19 @@ Works on Windows XP/Vista/7/8/8.1/10/11.
 
 == GNU/Linux ==
 
-Double Commander uses GTK2, Qt4 or Qt5 libraries on Linux. There are separately compiled versions for each library.
+Double Commander uses GTK2, Qt4, Qt5 or Qt6 libraries on Linux. There are separately compiled versions for each library.
 
 === GTK2 ===
 
 You need at least GTK 2.12 for Double Commander to work.
 
 === Qt4 ===
-* For DC v0.5.0 and up you need at least Qt 4.5; Qt 4.7 or higher is recommended.
 
-To use Qt4 version you also need Pascal Qt bindings called libQt4Pas. Check if your distribution does not already supply it; the library is also shipped with each DC release.
-You can download it from [http://users.telenet.be/Jan.Van.hijfte/qtforfpc/fpcqt4.html FPC Qt4 Binding page].
-Note that if you use Qt 4.7 or higher you need to use <pre>V2.5 (Qt 4.5.X, compatible till Qt 4.8.X)</pre> Otherwise you will get frequent crashes if your processor supports SSE2 instructions.
+To use Qt4 version you also need Pascal Qt bindings called libQt4Pas. Check if your distribution does not already supply it; the library is also shipped with portable Double Commander release.
+
+=== Qt5 ===
+
+To use Qt5 version you also need Pascal Qt bindings called libQt5Pas. Check if your distribution does not already supply it; the library is also shipped with portable Double Commander release.
 
 == Mac OS X ==
 
