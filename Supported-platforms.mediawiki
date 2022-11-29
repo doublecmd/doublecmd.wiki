@@ -38,3 +38,8 @@ To build the port from source:
 
 Default toolkit is GTK2, but it can be changed before building from
 source using 'make config' in the port directory.
+
+== Haiku ==
+
+Double Commander 1.1.0 has experimental Haiku support. Double Commander uses Qt5 library on Haiku.
+Also you need Pascal Qt bindings called libQt5Pas, which can be installed from HaikuDepot.
