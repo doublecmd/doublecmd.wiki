@@ -1,4 +1,5 @@
 == New features and changes ==
 * Fully featured built-in terminal
+* Dark mode support (Windows 10/11)
 * Base64 encoder/decoder archiver plugin
 * Viewer: view office XML documents (text only)
