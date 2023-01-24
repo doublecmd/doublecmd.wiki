@@ -128,7 +128,7 @@ Mount points (for highlighting through the search pattern, requires gio).
 
 === Android ADB ===
 
-The ultimate ADB (Android Debug Bridge) file system plugin for Double Commander and Total Commander with extra features.
+The ultimate ADB (Android Debug Bridge) file system plugin for Double Commander (GTK2) and Total Commander with extra features.
 
 [https://www.uniqtec.eu/index.php/android-adb Download]
 
