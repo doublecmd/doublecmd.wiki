@@ -77,7 +77,7 @@ Use <code>build.bat</code> script to build DC on Windows.
 
 First you need the <code>lazbuild</code> utility of Lazarus to be somewhere in your PATH or you need to have an environment variable <code>LAZARUS_HOME</code> pointing to it (e.g. <code>set LAZARUS_HOME=d:\path\to\my\Lazarus</code>).
 
-Execute the script to start the build process. Make sure you use <code>beta</code> parameter if you're building for the first time, so that also components and plugins are built:
+Execute the script to start the build process. Make sure you use <code>release</code> parameter if you're building for the first time, so that also components and plugins are built:
 
  > build.bat release
 
@@ -96,7 +96,7 @@ On Linux three widgetsets are supported: GTK2, Qt4 and Qt5. You can choose one b
 
  $ lcl=qt5 ./build.sh release
 
-Execute the script to start the build process. Make sure you use <code>beta</code> parameter if you're building for the first time, so that also components and plugins are built:
+Execute the script to start the build process. Make sure you use <code>release</code> parameter if you're building for the first time, so that also components and plugins are built:
 
  $ ./build.sh release
 
