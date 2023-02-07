@@ -60,6 +60,7 @@ If you want to use Lazarus IDE to develop Double Commander, first you have to in
  multithreadprocs/multithreadprocslaz.lpk
  dcpcrypt/dcpcrypt.lpk
  doublecmd/doublecmd_common.lpk
+ Image32/Image32.lpk (doublecmd >= 1.1)
  KASToolBar/kascomp.lpk
  gifanim/pkg_gifanim.lpk
  synunihighlighter/synuni.lpk
