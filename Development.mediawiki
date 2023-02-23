@@ -18,7 +18,7 @@ We tend to use latest development version of Lazarus from [https://gitlab.com/fr
 
 === Linux ===
 
-To build Double Commander on Linux you need to have development versions of a few libraries installed (<code>libxxx-dev</code> packages). If you get linking errors make sure you have all needed libraries. The following is the list of direct dependencies (packages names are from Ubuntu 10.04). If you use a package manager in your Linux distribution it should pull all of the indirect dependencies for you.
+To build Double Commander on Linux you need to have development versions of a few libraries installed (<code>libxxx-dev</code> packages). If you get linking errors make sure you have all needed libraries. The following is the list of direct dependencies (packages names are from Debian/Ubuntu). If you use a package manager in your Linux distribution it should pull all of the indirect dependencies for you.
 
  libdbus-1-dev
  libglib2.0-dev
