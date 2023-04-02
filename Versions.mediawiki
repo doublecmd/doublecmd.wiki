@@ -3,7 +3,7 @@
 
 {|class="wikitable" cellspacing=0 cellpadding="20" style="border: 1px solid;"
 | Latest release
-| [[Versions#1010|1.0.10]]
+| [[Versions#1011|1.0.11]]
 |-
 | style="border-top: 1px solid black;" | Current development version
 | style="border-top: 1px solid black;" | [[Versions#110-alpha|1.1.0 alpha]]
@@ -310,6 +310,11 @@ Lazarus 2.2.0 and FPC 3.2.0 is required to build.
 
 === 1.0.10 ===
 Released on 21.01.2023. [https://github.com/doublecmd/doublecmd/commits/v1.0.x?since=2022-12-04&until=2023-01-21 Full list of changes].
+
+Lazarus 2.2.0 and FPC 3.2.0 is required to build.
+
+=== 1.0.11 ===
+Released on 02.04.2023. [https://github.com/doublecmd/doublecmd/commits/v1.0.x?since=2023-01-22&until=2023-04-02 Full list of changes].
 
 Lazarus 2.2.0 and FPC 3.2.0 is required to build.
 
