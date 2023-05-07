@@ -6,13 +6,12 @@ You can install the experimental snapshots of Double Commander development versi
 == Repository on openSUSE Build Service (OBS) ==
 
 This [https://build.opensuse.org/project/show/home:Alexx2000:doublecmd-svn repository] contains packages for a several popular Linux distributions:
+* Arch
 * Debian
 * Fedora
 * openSUSE
 * Ubuntu
-* CentOS
 
 Follow the instructions to install one of packages:
 * [https://software.opensuse.org//download.html?project=home%3AAlexx2000%3Adoublecmd-svn&package=doublecmd-gtk doublecmd-gtk]
 * [https://software.opensuse.org//download.html?project=home%3AAlexx2000%3Adoublecmd-svn&package=doublecmd-qt doublecmd-qt]
-* [https://software.opensuse.org//download.html?project=home%3AAlexx2000%3Adoublecmd-svn&package=doublecmd-qt5 doublecmd-qt5]
