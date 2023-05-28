@@ -1,5 +1,9 @@
 == New features and changes ==
+* New Cocoa based macOS version
 * Fully featured built-in terminal
 * Dark mode support (Windows 10/11)
+* New file properties dialog (Unix)
 * Base64 encoder/decoder archiver plugin
+* Viewer: view with syntax highlighting
 * Viewer: view office XML documents (text only)
+* Find files - search text in the several encodings simultaneously
