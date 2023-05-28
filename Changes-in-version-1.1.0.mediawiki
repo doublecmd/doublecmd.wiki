@@ -3,6 +3,8 @@
 * New Cocoa based macOS version
 * Dark mode support (Windows 10/11)
 * New file properties dialog (Unix)
+* Experimental Haiku support
+* Qt 6 widgetset support
 * Search in the options dialog
 * Built-in SVG image support
 * Zip plugin: new options dialog
