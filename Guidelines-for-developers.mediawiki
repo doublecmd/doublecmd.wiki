@@ -39,6 +39,8 @@ if not DanielWroteThis then
 
 == Commiting to Git ==
 
+* Use <code>git rebase</code> to have linear history
+
 * Use prefixes in commit messages
 ** When adding a new function <pre>ADD: < what has been added ></pre>
 ** When correcting an error <pre>FIX: Bug < [bug number from bugtracker] > [description]</pre>
