@@ -1,3 +1,6 @@
+== Backward incompatible changes ==
+* All colors settings is stored in <code>colors.json</code> now.
+
 == New features and changes ==
 * Fully featured built-in terminal
 * New Cocoa based macOS version
