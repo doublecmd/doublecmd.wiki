@@ -1,5 +1,6 @@
 == Backward incompatible changes ==
-* All colors settings is stored in <code>colors.json</code> now.
+* All colors settings is stored in <code>colors.json</code> now
+* Portable version configuration is stored in the <code>settings</code> subdirectory now
 
 == New features and changes ==
 * Fully featured built-in terminal
