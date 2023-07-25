@@ -22,9 +22,9 @@ Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-alpha
 
 == macOS ==
 
-Reported as mostly working. The development for this operating system is limited, so if you find any problems patches are welcome.
+AArch64(Apple Silicon) and x86_64 are both fully supported on MacOS.
 
-Double Commander uses Cocoa library on macOS. Nightly builds of the development version are available [https://doublecmd.sourceforge.io/site/eng/snapshots.php here].
+Double Commander uses Cocoa library on macOS. Nightly builds of the development version are also available [https://doublecmd.sourceforge.io/site/eng/snapshots.php here].
 
 == FreeBSD ==
 
