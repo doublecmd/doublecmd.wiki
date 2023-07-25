@@ -22,9 +22,12 @@ Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-alpha
 
 == macOS ==
 
-AArch64(Apple Silicon) and x86_64 are both fully supported on MacOS.
+Double Commander uses Cocoa library on macOS, AArch64(Apple Silicon) and x86_64 are both fully supported.
 
-Double Commander uses Cocoa library on macOS. Nightly builds of the development version are also available [https://doublecmd.sourceforge.io/site/eng/snapshots.php here].
+Nightly builds of the development version are also available [https://doublecmd.sourceforge.io/site/eng/snapshots.php here].
+
+DC can also be installed through homebrew.
+<pre>brew install double-commander</pre>
 
 == FreeBSD ==
 
