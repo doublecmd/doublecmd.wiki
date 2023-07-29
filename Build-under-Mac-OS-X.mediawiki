@@ -1,10 +1,10 @@
-'''How to build Double Commander under Mac OS X'''
+'''How to build Double Commander under macOS'''
 
 * Install Xcode (command line developer tools), you can freely download it from [http://developer.apple.com/devcenter/mac/index.action Apple developer center] (needed registration).
-* Install Free Pascal 3.2.0, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%202.0.12 here], "fpc" and "fpcsrc" packages. For example for Intel Mac it is
- fpc-3.2.0.intel-macosx.dmg
- fpc-src-3.2.0-2-laz.pkg
-* Install Lazarus 2.0.12, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%202.0.12 here], "Lazarus" package. For example for Intel Mac it is
- Lazarus-2.0.12-x86_64-macosx.pkg
+* Install Free Pascal 3.2.2, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%203.0RC1 here], "fpc" and "fpcsrc" packages. For example for Intel Mac it is
+ fpc-3.2.2.intelarm64-macosx.dmg
+ fpc-src-3.2.2-20210709-macosx.dmg
+* Install Lazarus 3.0, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%203.0RC1 here], "Lazarus" package. For example for Intel Mac it is
+ Lazarus-3.0RC1-macosx-x86_64.pkg
 
 Build using instruction from "doc/INSTALL.txt", that is located in Double Commander source code.
