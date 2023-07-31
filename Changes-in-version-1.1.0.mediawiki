@@ -16,3 +16,4 @@
 * Viewer: view with syntax highlighting
 * Viewer: view office XML documents (text only)
 * Find files: search text in the several encodings simultaneously
+* <code>This computer</code> virtual folder support, work with portable devices (Windows Vista)
