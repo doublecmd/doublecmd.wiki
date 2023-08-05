@@ -6,7 +6,7 @@ Double Commander is a cross platform open source file manager with two panels si
 
 Double Commander can be run on several platforms and operating systems. It supports 32-bit and 64-bit processors. See [[Supported platforms]] for a complete list.
 
-See Double Commander in action in the [https://doublecmd.sourceforge.io/static_gallery_mirror Gallery].
+See Double Commander in action in the [https://doublecmd.sourceforge.io/gallery Gallery].
 
 == Where to start ==
 
