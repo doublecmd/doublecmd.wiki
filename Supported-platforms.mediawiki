@@ -18,7 +18,7 @@ To use Qt5 version you also need Pascal Qt bindings called libQt5Pas. If your di
 
 === Qt6 ===
 
-Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-alpha 1.1.0 alpha] has experimental Qt6 support. To use Qt6 version you also need Pascal Qt bindings called libQt6Pas.
+Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-beta 1.1.0 beta] has experimental Qt6 support. To use Qt6 version you also need Pascal Qt bindings called libQt6Pas.
 
 == macOS ==
 
@@ -44,5 +44,5 @@ source using 'make config' in the port directory.
 
 == Haiku ==
 
-Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-alpha 1.1.0 alpha] has experimental Haiku support. Double Commander uses Qt5 library on Haiku.
+Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-beta 1.1.0 beta] has experimental Haiku support. Double Commander uses Qt5 library on Haiku.
 Also you need Pascal Qt bindings called libQt5Pas, which can be installed from HaikuDepot.
