@@ -5,7 +5,7 @@
 == New features and changes ==
 * Fully featured built-in terminal
 * New Cocoa based macOS version
-* Dark mode support (Windows 10/11)
+* Dark mode support (Windows 10+)
 * New file properties dialog (Unix)
 * Experimental Haiku support
 * Qt 6 widgetset support (Lazarus 3.0)
@@ -16,4 +16,4 @@
 * Viewer: view with syntax highlighting
 * Viewer: view office XML documents (text only)
 * Find files: search text in the several encodings simultaneously
-* <code>This computer</code> virtual folder support, work with portable devices (Windows Vista)
+* <code>This computer</code> virtual folder support, work with portable devices (Windows Vista+)
