@@ -5,8 +5,11 @@
 | Latest release
 | [[Versions#1011|1.0.11]]
 |-
+| Current testing version
+| [[Versions#110-beta|1.1.0 beta]]
+|-
 | style="border-top: 1px solid black;" | Current development version
-| style="border-top: 1px solid black;" | [[Versions#110-alpha|1.1.0 alpha]]
+| style="border-top: 1px solid black;" | [[Versions#120-alpha|1.2.0 alpha]]
 |}
 
 
@@ -318,13 +321,20 @@ Released on 02.04.2023. [https://github.com/doublecmd/doublecmd/commits/v1.0.x?s
 
 Lazarus 2.2.0 and FPC 3.2.0 is required to build.
 
+== Testing versions ==
+
+=== 1.1.0 beta ===
+Released on 05.08.2023. [[Changes in version 1.1.0|List of changes]].
+
+Lazarus 2.2.0 and FPC 3.2.2 is required to build.
+
 == Development versions ==
 
-=== 1.1.0 alpha ===
+=== 1.2.0 alpha ===
 
 This is the current development version. The code is stored in a [https://github.com/doublecmd/doublecmd Git repository].
 
-Check the [[Changes in version 1.1.0|list of upcoming changes]] in this version.
+Check the [[Changes in version 1.2.0|list of upcoming changes]] in this version.
 
 If you want to try this version snapshots are available [https://doublecmd.sourceforge.io/site/eng/snapshots.php here]. There are builds for Windows, macOS, Linux-Qt5 and Linux-GTK2.
 
