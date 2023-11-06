@@ -1,4 +1,5 @@
 == Backward incompatible changes ==
+* Tab list is stored in <code>tabs.xml</code> now
 * All colors settings is stored in <code>colors.json</code> now
 * Portable version configuration is stored in the <code>settings</code> subdirectory now
 
