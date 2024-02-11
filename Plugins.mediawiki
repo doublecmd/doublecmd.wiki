@@ -10,6 +10,11 @@ Also you can see [https://github.com/j2969719/doublecmd-plugins additions for Do
 == Content plugins ==
 
 
+=== crx_wdx ===
+Content plugin for show info from *.crx (Chrome extensions) and *.xpi (Mozilla web extensions) files.
+
+[https://github.com/doublecmd/plugins/tree/master/wdx/crx_wdx Source]
+
 === Exif ===
 
 Show camera data like aperture and exposure time from JPG and Canon RAW image files.
@@ -70,7 +75,7 @@ Get some FictionBook2 (FB2) information. Cross-platform. Requires Lua library.
 
 === xpi_wdx ===
 
-It is destined to obtaining the information from xpi- and jar-files in which extensions and themes for Gecko-based applications (Firefox, Thunderbird, etc.) are distributed.
+It is destined to obtaining the information from xpi- and jar-files in which old XUL-extensions and themes for Gecko-based applications (Firefox, Thunderbird, etc.) are distributed.
 
 [https://github.com/doublecmd/plugins/tree/master/wdx/xpi_wdx Source]
 
