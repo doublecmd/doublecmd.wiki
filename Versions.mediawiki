@@ -6,7 +6,7 @@
 | [[Versions#1011|1.0.11]]
 |-
 | Current testing version
-| [[Versions#1110-beta|1.1.10 beta]]
+| [[Versions#1111-beta|1.1.11 beta]]
 |-
 | style="border-top: 1px solid black;" | Current development version
 | style="border-top: 1px solid black;" | [[Versions#120-alpha|1.2.0 alpha]]
@@ -377,6 +377,11 @@ Lazarus 2.2.0 and FPC 3.2.2 is required to build.
 Released on 17.02.2024. [https://github.com/doublecmd/doublecmd/commits/v1.1.x?since=2024-01-15&until=2024-02-16 Full list of changes].
 
 Lazarus 2.2.0 and FPC 3.2.2 is required to build.
+
+=== 1.1.11 beta ===
+Released on 10.03.2024. [https://github.com/doublecmd/doublecmd/commits/v1.1.x?since=2024-02-17&until=2024-03-10 Full list of changes].
+
+Lazarus 2.2.6 and FPC 3.2.2 is required to build.
 
 == Development versions ==
 
