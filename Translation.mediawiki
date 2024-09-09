@@ -28,7 +28,7 @@ Double Commander is currently translated to following languages:
 
 If there is no translation to your language then you need to download a language template file called <code>doublecmd.po</code>. Depending on which version you want to translate download appropriate <code>po</code> file:
 
-* [https://raw.githubusercontent.com/doublecmd/doublecmd/v1.1.x/language/doublecmd.po latest release]
+* [https://raw.githubusercontent.com/doublecmd/doublecmd/v1.1.x/language/doublecmd.pot latest release]
 * [https://raw.githubusercontent.com/doublecmd/doublecmd/master/language/doublecmd.pot development version]
 
 Now you need to rename the file to include your language tag as defined by [http://en.wikipedia.org/wiki/IETF_language_tag IETF language tag]. Usually you will only use two-letter language tag maybe followed by two-letter region code.
