@@ -3,10 +3,7 @@
 
 {|class="wikitable" cellspacing=0 cellpadding="20" style="border: 1px solid;"
 | Latest release
-| [[Versions#1011|1.0.11]]
-|-
-| Current testing version
-| [[Versions#1111-beta|1.1.11 beta]]
+| [https://github.com/doublecmd/doublecmd/releases/tag/v1.1.19 1.1.19]
 |-
 | style="border-top: 1px solid black;" | Current development version
 | style="border-top: 1px solid black;" | [[Versions#120-alpha|1.2.0 alpha]]
