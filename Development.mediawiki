@@ -56,16 +56,15 @@ To download the current development version use the following command:
 If you want to use Lazarus IDE to develop Double Commander, first you have to install a few additional components all of which reside in <code>components</code> directory of DC sources. You must open each <code>.lpk</code> package file:
 
  chsdet/chsdet.lpk
- CmdLine/cmdbox.lpk (doublecmd < 1.1)
  multithreadprocs/multithreadprocslaz.lpk
- dcpcrypt/dcpcrypt.lpk
+ kascrypt/kascrypt.lpk
  doublecmd/doublecmd_common.lpk
- Image32/Image32.lpk (doublecmd >= 1.1)
+ Image32/Image32.lpk
  KASToolBar/kascomp.lpk
  gifanim/pkg_gifanim.lpk
  synunihighlighter/synuni.lpk
  viewer/viewerpackage.lpk
- virtualterminal/virtualterminal.lpk (doublecmd >= 1.1)
+ virtualterminal/virtualterminal.lpk
 
 and install it into Lazarus (menu: Package -> Open package file (.lpk) -> Browse to needed .lpk file -> Press "Install", if "Install" disabled then press "Compile" instead). Choose "No" when asked for rebuilding Lazarus after each package then rebuild Lazarus when you have installed all of them.
 
