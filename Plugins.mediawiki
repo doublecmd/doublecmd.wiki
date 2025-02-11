@@ -188,6 +188,14 @@ Treats .torrent files as archives.
 
 == Viewer Plugins ==
 
+=== AnyELF ===
+
+ELF File Viewer
+
+The plugin is capable to dump ELF (Executable and Linkable Format) format files.
+
+[https://github.com/Pasha-From-Russia/AnyELF-for-Double-Commander Source]
+
 === FileInfo ===
 
 Displays various information about file using command line utilities.
