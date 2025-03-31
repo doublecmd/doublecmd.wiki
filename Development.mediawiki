@@ -26,6 +26,8 @@ To build Double Commander on Linux you need to have development versions of a fe
  libgtk2.0-dev      (only GTK2)
  libqt4pas-dev      (only Qt4)
  libqt5pas-dev      (only Qt5)
+ libqt6pas-dev      (only Qt6)
+
 
 If you don't have <code>libQt4Pas</code> in your distribution you can download it from [http://users.telenet.be/Jan.Van.hijfte/qtforfpc/fpcqt4.html FPC Qt4 Binding page]. Then you'll also need these dependencies:
 
