@@ -10,18 +10,18 @@ Double Commander uses [http://www.ghisler.com/ Total Commander] plugin API, so y
 |-
 |WCX
 |Writing packer plugins
-|[https://tinyurl.com/tcwcxapi221se online] [http://ghisler.fileburst.com/plugins/wcx_ref2.21se_chm.zip offline]
+|[https://ghisler.github.io/WCX-SDK/table_of_contents.htm online] [http://ghisler.fileburst.com/plugins/wcx_ref2.21se_chm.zip offline]
 |-
 |WDX
 |Writing content plugins
-|[https://tinyurl.com/tcwdxapi212 online] [https://ghisler.fileburst.com/content/contentpluginhelp212_chm.zip offline]
+|[https://ghisler.github.io/WDX-SDK/contents.htm online] [https://ghisler.fileburst.com/content/contentpluginhelp212_chm.zip offline]
 |-
 |WFX
 |Writing file system plugins
-|[https://tinyurl.com/tcwfxapi21se online] [http://ghisler.fileburst.com/fsplugins/fspluginhelp2.1se_chm.zip offline]
+|[https://ghisler.github.io/WFX-SDK/contents.htm online] [http://ghisler.fileburst.com/fsplugins/fspluginhelp2.1se_chm.zip offline]
 |-
 |WLX
 |Writing lister plugins
-|[https://tinyurl.com/tcwlxapi21 online] [http://ghisler.fileburst.com/lsplugins/listplughelp2.1_chm.zip offline]
+|[https://ghisler.github.io/WLX-SDK/contents.htm online] [http://ghisler.fileburst.com/lsplugins/listplughelp2.1_chm.zip offline]
 |}
 But use header files from Double Commander [https://github.com/doublecmd/doublecmd/tree/master/sdk SDK].
