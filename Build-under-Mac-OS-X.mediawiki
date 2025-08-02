@@ -4,7 +4,7 @@
 * Install Free Pascal 3.2.2, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%203.0 here], "fpc" and "fpcsrc" packages. For example for Intel Mac it is
  fpc-3.2.2.intelarm64-macosx.dmg
  fpc-src-3.2.2-20210709-macosx.dmg
-* Install Lazarus 3.0, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%203.0 here], "Lazarus" package. For example for Intel Mac it is
- Lazarus-3.0-macosx-x86_64.pkg
+* Install latest Lazarus, you can download it from [https://sourceforge.net/projects/lazarus/files/Lazarus%20macOS%20x86-64/Lazarus%204.2/ here], "Lazarus" package. For example for Intel Mac it is
+ lazarus-darwin-x86_64-4.2.zip
 
 Build using instruction from "doc/INSTALL.txt", that is located in Double Commander source code.
