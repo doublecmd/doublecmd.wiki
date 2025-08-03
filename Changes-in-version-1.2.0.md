@@ -4,6 +4,7 @@
 * Speed-up tarballs handling
 * Calculate and verify XXH128 hash
 * Create separate checksum file for each directory
+* JPEG XL image format support (via `libjxl` library)
 * Wfx-plugins - FsExtractCustomIcon function support (root path only)
 ### macOS
 * iCloud Drive supported
