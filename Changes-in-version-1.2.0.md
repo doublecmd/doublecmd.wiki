@@ -2,10 +2,12 @@
 * New GIF-viewer engine
 * YAML syntax highlighter
 * Speed-up tarballs handling
+* New calculate checksum dialog
 * Calculate and verify XXH128 hash
 * Speed-up SHA512 using AVX2 (x86_64)
 * Speed-up BLAKE3 using NEON (aarch64)
 * Create separate checksum file for each directory
+* New supported archive types: BR, TAR.BR (BROTLI)
 * JPEG XL image format support (via `libjxl` library)
 * Wfx-plugins - FsExtractCustomIcon function support (root path only)
 ### macOS
