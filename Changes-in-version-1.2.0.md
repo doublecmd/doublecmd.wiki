@@ -4,11 +4,14 @@
 * Speed-up tarballs handling
 * New calculate checksum dialog
 * Calculate and verify XXH128 hash
+* Speed-up SHA3 using AVX2 (x86_64)
 * Speed-up SHA512 using AVX2 (x86_64)
 * Speed-up BLAKE3 using NEON (aarch64)
 * Create separate checksum file for each directory
 * New supported archive types: BR, TAR.BR (BROTLI)
 * JPEG XL image format support (via `libjxl` library)
+* Option to display free space label at the drive bar
+* Multi-rename - replace also in file extensions option
 * Wfx-plugins - FsExtractCustomIcon function support (root path only)
 ### macOS
 * iCloud Drive supported
