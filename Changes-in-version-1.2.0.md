@@ -17,6 +17,7 @@
 * Option to display free space label at the drive bar
 * Multi-rename - replace also in file extensions option
 * Wfx-plugins - FsExtractCustomIcon function support (root path only)
+* SevenZip plugin that supports same archive types as 7-Zip application (Linux)
 ### macOS
 * iCloud Drive supported
 * Cloud Drive supported (DropBox / Yandex / One Drive / Box / Amazon S3 / Alibaba OSS / Tencent COS / Huawei OBS / Qiniu KODO / Upyun USS / S3 Compatible etc. )
