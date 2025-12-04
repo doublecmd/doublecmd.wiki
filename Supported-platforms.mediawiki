@@ -18,7 +18,7 @@ To use Qt5 version you also need Pascal Qt bindings called libQt5Pas. If your di
 
 === Qt6 ===
 
-Double Commander [https://github.com/doublecmd/doublecmd/wiki/Versions#110-beta 1.1.0 beta] has experimental Qt6 support. To use Qt6 version you also need Pascal Qt bindings called libQt6Pas.
+To use Qt6 version you also need Pascal Qt bindings called libQt6Pas. If your distribution does not already supply it then you can get it from portable Double Commander release.
 
 == macOS ==
 
