@@ -10,7 +10,7 @@ Current development version requires at least FPC 3.2.2.
 === Lazarus ===
 Each Double Commander release is usually built with latest stable version of Lazarus.
 
-Current development version requires Lazarus 2.2.6 (3.0 under macOS) or later. 
+Current development version requires Lazarus 4.0 or later. 
 
 We tend to use latest development version of Lazarus from [https://gitlab.com/freepascal.org/lazarus/lazarus/-/tree/main Git] so that any regressions that affect Double Commander can be discovered, reported and fixed before next stable Lazarus release and to adapt earlier to any changes in Lazarus. This way you also keep up-to-date with latest bug fixes in Lazarus.
 
