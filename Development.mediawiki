@@ -122,7 +122,7 @@ If you intend to write code for Double Commander please check the [[Guidelines f
 
 Currently there is no specific goals list, but some ways you can help:
 
-* Test and report bugs. Most important are crashes that can be reproduced or that generate a backtrace in <code>doublecmd.err</code> file. There are sometimes bugs only exhibited on x86_64 but not on i386 and since we don't have much access to x86_64 they usually are not caught. See [[Making a bug report]] page for guidelines on how to make a good bug report.
+* Test and report bugs. Most important are crashes that can be reproduced or that generate a backtrace in <code>doublecmd.err</code> file. See [[Making a bug report]] page for guidelines on how to make a good bug report.
 
 * Look at the [https://doublecmd.sourceforge.io/mantisbt/set_project.php?project_id=1 bugtracker] for bugs you could fix or help fixing. Especially looking for fixing bugs on x86_64-Linux, Windows Vista, 7 64-bit, MacOSX. 
 
