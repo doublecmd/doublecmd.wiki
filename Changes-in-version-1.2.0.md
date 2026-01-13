@@ -22,7 +22,7 @@
 ### macOS
 * iCloud Drive supported
 * Cloud Drive supported (DropBox / Yandex / One Drive / Box / Amazon S3 / Alibaba OSS / Tencent COS / Huawei OBS / Qiniu KODO / Upyun USS / S3 Compatible etc. )
-* Smart Folder supported for browse
+* Smart Folder supported for browsing
 * Finder Tag supported
 * Share files supported
 * clone files supported (on APFS)
