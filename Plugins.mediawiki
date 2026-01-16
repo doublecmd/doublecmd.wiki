@@ -137,12 +137,6 @@ The ultimate ADB (Android Debug Bridge) file system plugin for Double Commander 
 
 [https://www.uniqtec.eu/index.php/android-adb Download]
 
-=== hdfs_wfx ===
-
-Hadoop HDFS Double Commander / Tux Commander file system plugin.
-
-[https://github.com/calinrc/hdfs_wfx Source]
-
 === cloud_storage ===
 
 Wfx plugin for Total/Double commander for cloud storages (Dropbox, Google Drive, Yandex Disk).
@@ -150,6 +144,19 @@ Wfx plugin for Total/Double commander for cloud storages (Dropbox, Google Drive,
 [https://github.com/j2969719/cloud_storage Source]
 [https://github.com/ivanenko/cloud_storage Original]
 [https://doublecmd.sourceforge.io/forum/viewtopic.php?f=5&p=27006 Forum]
+
+=== hdfs_wfx ===
+
+Hadoop HDFS Double Commander / Tux Commander file system plugin.
+
+[https://github.com/calinrc/hdfs_wfx Source]
+
+=== mtp_plugin ===
+
+MTP plugin for Double Commander in macOS.
+Plugin allows Double Commander to interact with files in devices transferring data using MTP (Media Transfer Protocol).
+
+[https://github.com/BigIskander/mtp_plugin_doublecommander/releases Download] [https://github.com/BigIskander/mtp_plugin_doublecommander Source]
 
 === ydisk_commander ===
 
