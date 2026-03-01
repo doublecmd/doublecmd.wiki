@@ -6,7 +6,7 @@
 | [https://github.com/doublecmd/doublecmd/releases/tag/v1.1.32 1.1.32]
 |-
 | style="border-top: 1px solid black;" | Current testing version
-| style="border-top: 1px solid black;" | [https://github.com/doublecmd/doublecmd/releases/tag/v1.2.1 1.2.1 beta]
+| style="border-top: 1px solid black;" | [https://github.com/doublecmd/doublecmd/releases/tag/v1.2.3 1.2.3 beta]
 |-
 | style="border-top: 1px solid black;" | Current development version
 | style="border-top: 1px solid black;" | [[Versions#130-alpha|1.3.0 alpha]]
