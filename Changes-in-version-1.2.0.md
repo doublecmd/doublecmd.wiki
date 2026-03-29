@@ -5,6 +5,7 @@
 * New GIF-viewer engine
 * YAML syntax highlighter
 * Speed-up tarballs handling
+* GTK 3 support (Lazarus 5.0)
 * New calculate checksum dialog
 * Calculate and verify XXH128 hash
 * Speed-up SHA3 using AVX2 (x86_64)
