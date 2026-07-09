@@ -1,4 +1,5 @@
 ## Backward incompatible changes
+* Directory hotlist is stored in the <code>localconfig.xml</code> now.
 * Secure password store format had changed (file <code>pwd.ini</code>). The old format is converted on first use, new file format cannot be used with previous Double Commander versions. New format uses <code>Argon2</code> key derivation function.
 
 ## New features and changes
