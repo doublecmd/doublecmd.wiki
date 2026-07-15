@@ -9,10 +9,9 @@
 * GTK 3 support (Lazarus 5.0)
 * New calculate checksum dialog
 * Calculate and verify XXH128 hash
-* Speed-up SHA3 using AVX2 (x86_64)
-* Speed-up SHA512 using AVX2 (x86_64)
 * Speed-up BLAKE3 using NEON (aarch64)
 * Speed-up SHA256 using ARM64CE (aarch64)
+* Speed-up SHA3, SHA512 using AVX2 (x86_64)
 * Better High-DPI support (Cocoa, Qt6 + Wayland)
 * Create separate checksum file for each directory
 * New supported archive types: BR, TAR.BR (BROTLI)
