@@ -133,8 +133,10 @@ Mount points (for highlighting through the search pattern, requires gio).
 
 === adb-wfx ===
 
-ADB file-system (WFX) plugin for Double Commander — browse Android devices over ADB with modification dates preserved.
+Double Commander WFX file-system plugin that browses, copies, renames, and deletes files on an Android device over ADB (Android Debug Bridge).
 
+[https://github.com/vmurin/adb-wfx-plugin Source]
+[https://github.com/vmurin/adb-wfx-plugin/releases/latest Download]
 
 === Android ADB ===
 
