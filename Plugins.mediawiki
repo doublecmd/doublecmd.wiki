@@ -131,6 +131,11 @@ Mount points (for highlighting through the search pattern, requires gio).
 
 == File System ==
 
+=== adb-wfx ===
+
+ADB file-system (WFX) plugin for Double Commander — browse Android devices over ADB with modification dates preserved.
+
+
 === Android ADB ===
 
 The ultimate ADB (Android Debug Bridge) file system plugin for Double Commander (GTK2) and Total Commander with extra features.
