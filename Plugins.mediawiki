@@ -165,6 +165,12 @@ Plugin allows Double Commander to interact with files in devices transferring da
 
 [https://github.com/BigIskander/mtp_plugin_doublecommander/releases Download] [https://github.com/BigIskander/mtp_plugin_doublecommander Source]
 
+=== doublecmd-kmtp ===
+
+MTP devices (Android phones) on Linux through KDE's kmtpd (kio-extras): browse, copy, move, rename, delete, view/edit; no FUSE, works alongside Dolphin.
+
+[https://github.com/jakubklos77/doublecmd-kmtp/releases Download] [https://github.com/jakubklos77/doublecmd-kmtp Source]
+
 === ydisk_commander ===
 
 Yandex Disk wfx plugin for Total/Double commander.
